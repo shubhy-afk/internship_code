@@ -1,0 +1,57 @@
+# Cache Engine — CLI Demo Walkthrough
+
+## What Was Built
+
+Complete Semantic Cache Engine project in `xell/` with a CLI-based demo and automated test suite — no UI required.
+
+## Project Structure
+
+| File | Purpose |
+|------|---------|
+| [cache_engine.py](file:///c:/Users/91991/OneDrive/Desktop/xell/cache_engine.py) | Core engine — FAISS, LRU, TTL, thread safety, 5-step pipeline |
+| [embeddings.py](file:///c:/Users/91991/OneDrive/Desktop/xell/embeddings.py) | MiniLM-L6-v2 embedding wrapper (384-d vectors) |
+| [validator_plugins.py](file:///c:/Users/91991/OneDrive/Desktop/xell/validator_plugins.py) | 7 domain validators (Medical, Compliance, Security, etc.) |
+| [domain_config.py](file:///c:/Users/91991/OneDrive/Desktop/xell/domain_config.py) | Domain presets (Clinical, Legal, Support, Finance, CodeGen, CyberSec) |
+| [data_loader.py](file:///c:/Users/91991/OneDrive/Desktop/xell/data_loader.py) | CSV loader for cache pre-warming |
+| [demo.py](file:///c:/Users/91991/OneDrive/Desktop/xell/demo.py) | **Interactive CLI demo** — 7 scenarios + REPL |
+| [run_tests.py](file:///c:/Users/91991/OneDrive/Desktop/xell/run_tests.py) | **19 automated tests** with coloured output |
+
+## Test Results — All 19 Passed ✅
+
+| # | Test | Status |
+|---|------|--------|
+| 1 | First query → MISS | ✅ |
+| 2 | Same query → HIT (>0.99 similarity) | ✅ |
+| 3 | Paraphrased → semantic HIT (≥0.85) | ✅ |
+| 4 | Dissimilar query → MISS | ✅ |
+| 5 | Medical emergency → BLOCKED | ✅ |
+| 6 | Drug combo (aspirin+ibuprofen) → BLOCKED | ✅ |
+| 7 | Finance compliance → BLOCKED | ✅ |
+| 8 | PassThrough validator → allows all | ✅ |
+| 9 | TTL expiry (1s TTL, 2s wait) → MISS | ✅ |
+| 10 | TTL still fresh → HIT | ✅ |
+| 11 | LRU eviction (size 3 → 4 entries) | ✅ |
+| 12 | LRU preserves recently accessed | ✅ |
+| 13 | Bulk insert pre-warming | ✅ |
+| 14 | Stats tracking (queries/hits/misses) | ✅ |
+| 15 | Hit rate calculation (~66.7%) | ✅ |
+| 16 | Domain isolation (separate caches) | ✅ |
+| 17 | Pipeline steps recorded | ✅ |
+| 18 | Clear resets everything | ✅ |
+| 19 | HIT faster than MISS | ✅ |
+
+## How to Run
+
+### Automated tests
+```powershell
+cd c:\Users\91991\OneDrive\Desktop\xell
+py run_tests.py
+```
+
+### Interactive demo (7 scenarios + REPL)
+```powershell
+cd c:\Users\91991\OneDrive\Desktop\xell
+py demo.py
+```
+
+In the REPL, type any query and see HIT/MISS/BLOCKED results. Commands: [stats](file:///c:/Users/91991/chache/cache_engine.py#302-312), [clear](file:///c:/Users/91991/chache/cache_engine.py#313-324), `domain <name>`, `quit`.

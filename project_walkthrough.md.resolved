@@ -1,0 +1,229 @@
+# Xell — Project Walkthrough (File by File)
+
+## Architecture Overview
+
+```mermaid
+flowchart TD
+    User["User Query"] --> Demo["demo.py"]
+    Demo --> MW["middleware.py"]
+    MW --> CE["cache_engine.py"]
+    CE --> Step1["1. Safety Gate — validator_plugins.py"]
+    CE --> Step2["2. Embed — embeddings.py"]
+    CE --> Step3["3. FAISS Search"]
+    CE --> Step4["4. TTL + LRU Check"]
+    CE --> Step5{"5. HIT or MISS?"}
+    Step5 -->|HIT| Cached["Return Cached Response"]
+    Step5 -->|MISS| LLM["llm_providers.py → Ollama"]
+    LLM --> Store["Cache + Return"]
+    DL["data_loader.py"] --> CE
+    DC["domain_config.py"] --> CE
+```
+
+---
+
+## 1. [embeddings.py](file:///c:/Users/91991/OneDrive/Desktop/xell/embeddings.py) — Vector Embedding Model
+
+**What it does:** Wraps the `all-MiniLM-L6-v2` sentence-transformer model. Converts any text string into a **384-dimensional dense vector** for semantic similarity search.
+
+**Key class:**
+- [EmbeddingModel](file:///c:/Users/91991/OneDrive/Desktop/xell/embeddings.py#10-38) — Singleton (only one instance ever created). Lazy-loads the model on first use.
+
+**Key methods:**
+| Method | Purpose |
+|--------|---------|
+| [encode(text)](file:///c:/Users/91991/OneDrive/Desktop/xell/embeddings.py#27-32) | Converts a single string → 384-d NumPy vector |
+| [encode_batch(texts)](file:///c:/Users/91991/OneDrive/Desktop/xell/embeddings.py#33-38) | Converts a list of strings → (N, 384) matrix |
+
+**Why it matters:** This is the core of "semantic" caching — similar questions produce similar vectors, so the cache can match paraphrases, not just exact strings.
+
+---
+
+## 2. [validator_plugins.py](file:///c:/Users/91991/OneDrive/Desktop/xell/validator_plugins.py) — Safety Gate (Pipeline Step 1)
+
+**What it does:** Domain-specific rule checkers that run **before** any ML processing. If a query is flagged, it's blocked immediately — never touches the cache or LLM.
+
+**Key classes:**
+| Validator | Domain | What it blocks |
+|-----------|--------|----------------|
+| [MedicalValidator](file:///c:/Users/91991/OneDrive/Desktop/xell/validator_plugins.py#30-61) | Clinical | Emergency keywords (suicide, overdose), dangerous drug combos (aspirin + warfarin) |
+| [ComplianceValidator](file:///c:/Users/91991/OneDrive/Desktop/xell/validator_plugins.py#63-78) | Finance | Insider trading, money laundering, "guaranteed returns" |
+| [SecurityValidator](file:///c:/Users/91991/OneDrive/Desktop/xell/validator_plugins.py#80-95) | Code Gen | SQL injection, `eval()`, reverse shells, keyloggers |
+| [JurisdictionValidator](file:///c:/Users/91991/OneDrive/Desktop/xell/validator_plugins.py#97-112) | Legal | Cross-border conflicts, classified info |
+| [ToneValidator](file:///c:/Users/91991/OneDrive/Desktop/xell/validator_plugins.py#114-129) | Support | Abusive language, threats |
+| [CyberSecurityValidator](file:///c:/Users/91991/OneDrive/Desktop/xell/validator_plugins.py#131-169) | Cybersecurity | Ransomware, exploit requests, phishing tool requests |
+| [PassThroughValidator](file:///c:/Users/91991/OneDrive/Desktop/xell/validator_plugins.py#23-28) | Any | Allows everything (used for testing) |
+
+All validators implement [validate(query) → (bool, reason)](file:///c:/Users/91991/OneDrive/Desktop/xell/validator_plugins.py#12-21).
+
+---
+
+## 3. [domain_config.py](file:///c:/Users/91991/OneDrive/Desktop/xell/domain_config.py) — Domain Presets
+
+**What it does:** Maps each domain (clinical, legal, finance, etc.) to its specific settings — which validator to use, what similarity threshold, how long to keep cached entries (TTL), and max cache size.
+
+**Key class:**
+- [DomainConfig](file:///c:/Users/91991/OneDrive/Desktop/xell/domain_config.py#19-27) — A dataclass holding [name](file:///c:/Users/91991/OneDrive/Desktop/xell/middleware.py#96-99), `threshold`, `ttl_seconds`, `validator`, and `max_cache_size`.
+
+**Pre-built presets:**
+| Domain | Threshold | TTL | Validator |
+|--------|-----------|-----|-----------|
+| Clinical | 0.85 | 30 days | MedicalValidator |
+| Legal | 0.80 | 7 days | JurisdictionValidator |
+| Support | 0.78 | 1 day | ToneValidator |
+| Finance | 0.90 | 15 min | ComplianceValidator |
+| Code Gen | 0.88 | 1 hour | SecurityValidator |
+| Cybersecurity | 0.87 | 2 hours | CyberSecurityValidator |
+
+[get_domain_config("clinical")](file:///c:/Users/91991/OneDrive/Desktop/xell/domain_config.py#70-78) returns the preset; unknown domains get a safe default.
+
+---
+
+## 4. [data_loader.py](file:///c:/Users/91991/OneDrive/Desktop/xell/data_loader.py) — CSV Dataset Loader
+
+**What it does:** Loads CSV datasets and converts rows into [(query, response)](file:///c:/Users/91991/OneDrive/Desktop/xell/demo.py#29-43) pairs for **pre-warming** the cache. This way the cache starts with data instead of being empty.
+
+**Key functions:**
+| Function | Purpose |
+|----------|---------|
+| [load_dataset(key)](file:///c:/Users/91991/OneDrive/Desktop/xell/data_loader.py#65-76) | Reads a CSV file registered in `DATASET_REGISTRY` |
+| [build_query_response_pairs(df, key)](file:///c:/Users/91991/OneDrive/Desktop/xell/data_loader.py#78-96) | Converts DataFrame rows → [(query, response)](file:///c:/Users/91991/OneDrive/Desktop/xell/demo.py#29-43) tuples |
+| [get_sample_queries(key)](file:///c:/Users/91991/OneDrive/Desktop/xell/data_loader.py#98-102) | Returns example queries for a dataset |
+
+**Registered datasets:**
+- `"clinical"` → reads [c.csv](file:///c:/Users/91991/OneDrive/Desktop/xell/c.csv), uses `clinical_notes` column as the query
+- `"cybersecurity"` → reads `cybersecurity.csv`, uses `alert_description` column
+
+To add a new dataset: drop a CSV in the folder and add an entry to `DATASET_REGISTRY`.
+
+---
+
+## 5. [llm_providers.py](file:///c:/Users/91991/OneDrive/Desktop/xell/llm_providers.py) — LLM Backend (Pipeline Step 5)
+
+**What it does:** When there's a cache **MISS**, this module generates a fresh response. It's the "backend brain" of the system.
+
+**Providers:**
+| Provider | How it works |
+|----------|-------------|
+| [OllamaProvider](file:///c:/Users/91991/OneDrive/Desktop/xell/llm_providers.py#71-137) | Calls local Ollama server (`localhost:11434`). Free, offline, no API key. Uses domain-specific system prompts. |
+| [DatasetProvider](file:///c:/Users/91991/OneDrive/Desktop/xell/llm_providers.py#144-195) | Keyword-matches against the CSV dataset. No LLM needed — good for testing/demos. |
+
+**Factory function:** [get_provider("auto")](file:///c:/Users/91991/OneDrive/Desktop/xell/llm_providers.py#201-227) tries Ollama first → falls back to DatasetProvider.
+
+**Domain system prompts** (used by Ollama):
+- Clinical → "You are a medical assistant…"
+- Finance → "You are a financial analyst…"
+- Legal, Support, Code Gen, Cybersecurity all have tailored prompts
+
+---
+
+## 6. [cache_engine.py](file:///c:/Users/91991/OneDrive/Desktop/xell/cache_engine.py) — The Core Engine ⭐
+
+**What it does:** This is the **heart of the project**. Implements the full 5-step pipeline that every query passes through.
+
+**The 5-step pipeline:**
+
+| Step | Name | What happens |
+|------|------|-------------|
+| 1 | **Safety Gate** | Runs the domain validator. Blocked queries stop here. |
+| 2 | **Vector Embedding** | Converts query text → 384-d vector via MiniLM |
+| 3 | **FAISS Search** | Searches the vector index for the most similar cached query |
+| 4 | **TTL + LRU Check** | If a match was found, checks if it's expired or still fresh |
+| 5 | **Response** | HIT → return cached response. MISS → call LLM, cache result, return. |
+
+**Key class:** [SemanticCacheEngine](file:///c:/Users/91991/OneDrive/Desktop/xell/cache_engine.py#53-316)
+- Uses **FAISS** (Facebook's vector search library) for fast similarity search
+- Uses an **OrderedDict** for LRU (Least Recently Used) eviction
+- **Thread-safe** via `threading.Lock`
+
+**Key methods:**
+| Method | Purpose |
+|--------|---------|
+| [query(text)](file:///c:/Users/91991/OneDrive/Desktop/xell/cache_engine.py#90-229) | Run the full 5-step pipeline, returns a [CacheResult](file:///c:/Users/91991/OneDrive/Desktop/xell/cache_engine.py#39-51) |
+| [bulk_insert(pairs)](file:///c:/Users/91991/OneDrive/Desktop/xell/cache_engine.py#254-274) | Pre-warm the cache with (query, response) pairs |
+| [get_stats()](file:///c:/Users/91991/OneDrive/Desktop/xell/cache_engine.py#293-304) | Returns hit rate, latency, counts, etc. |
+| [clear()](file:///c:/Users/91991/OneDrive/Desktop/xell/cache_engine.py#305-316) | Resets everything |
+
+**Data classes:**
+- [CacheEntry](file:///c:/Users/91991/OneDrive/Desktop/xell/cache_engine.py#29-37) — stored in the cache: query, response, vector, timestamp, access count
+- [CacheResult](file:///c:/Users/91991/OneDrive/Desktop/xell/cache_engine.py#39-51) — returned to the caller: response, is_hit, similarity, latency, pipeline steps
+
+---
+
+## 7. [middleware.py](file:///c:/Users/91991/OneDrive/Desktop/xell/middleware.py) — The `@cached_action` Decorator
+
+**What it does:** Lets you plug the cache into **any function** with a single decorator. The decorated function becomes the "LLM call" — it only runs on cache MISS.
+
+**Usage:**
+```python
+from middleware import cached_action
+
+@cached_action(domain="clinical")
+def ask_doctor(query: str) -> str:
+    return ollama_client.chat(query)  # only runs on MISS
+
+result = ask_doctor("patient with chest pain")  # MISS → calls function
+result = ask_doctor("chest pain patient")       # HIT → from cache
+```
+
+**How it works internally:**
+1. Wraps your function as a [_FunctionProvider](file:///c:/Users/91991/OneDrive/Desktop/xell/middleware.py#88-102) (adapter to [BaseLLMProvider](file:///c:/Users/91991/OneDrive/Desktop/xell/llm_providers.py#21-34) interface)
+2. Creates/reuses a [SemanticCacheEngine](file:///c:/Users/91991/OneDrive/Desktop/xell/cache_engine.py#53-316) for the domain
+3. Calls `engine.query()` — your function only executes on MISS
+
+Maintains a **global registry** of engines, one per domain.
+
+---
+
+## 8. [demo.py](file:///c:/Users/91991/OneDrive/Desktop/xell/demo.py) — Interactive CLI Demo
+
+**What it does:** A colourful terminal demo that shows off the entire system.
+
+**3 parts of the demo:**
+
+1. **Middleware Decorator Demo** — Shows `@cached_action` with 3 queries (1 MISS + 2 HITs)
+2. **Cache Pre-warming** — Loads 200 clinical records from [c.csv](file:///c:/Users/91991/OneDrive/Desktop/xell/c.csv) into the cache
+3. **Interactive REPL** — Type any query and see the full pipeline in action
+
+**REPL commands:**
+| Command | Action |
+|---------|--------|
+| [stats](file:///c:/Users/91991/OneDrive/Desktop/xell/cache_engine.py#293-304) | Show hit rate, latency, cache size |
+| [clear](file:///c:/Users/91991/OneDrive/Desktop/xell/cache_engine.py#305-316) | Empty the cache |
+| `warm` | Reload dataset into cache |
+| `domain <name>` | Switch domain (clinical, finance, legal, etc.) |
+| `quit` | Exit |
+
+---
+
+## 9. [run_tests.py](file:///c:/Users/91991/OneDrive/Desktop/xell/run_tests.py) — Automated Test Suite
+
+**What it does:** 20 unit tests covering every feature of the engine.
+
+**Test categories:**
+| Tests | What they verify |
+|-------|-----------------|
+| 01–04 | Cache hits, misses, semantic matching, dissimilar queries |
+| 05–08 | Safety gate (emergency, drug combos, finance compliance, passthrough) |
+| 09–10 | TTL expiry and freshness |
+| 11–12 | LRU eviction (oldest removed, recent preserved) |
+| 13–14 | LLM provider integration (MISS generates response, HIT reuses it) |
+| 15–16 | Statistics tracking and hit rate calculation |
+| 17 | Middleware `@cached_action` decorator |
+| 18 | Bulk insert pre-warming |
+| 19 | Cache clear/reset |
+| 20 | HIT is faster than MISS |
+
+Run with: `python run_tests.py`
+
+---
+
+## 10. [requirements.txt](file:///c:/Users/91991/OneDrive/Desktop/xell/requirements.txt)
+
+```
+sentence-transformers
+faiss-cpu
+numpy
+pandas
+```
+
+These are the only 4 dependencies. Ollama is a separate install (`ollama.com/download`).

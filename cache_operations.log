@@ -1,0 +1,1363 @@
+2026-03-13 10:29:44 | INFO    | QUERY    | [Clinical] "patient with headache and shortness of breath"
+2026-03-13 10:29:51 | DEBUG   | STORE    | query="patient with headache and shortness of breath"
+2026-03-13 10:29:51 | INFO    | MISS     | sim=0.0000 | latency=7230.8ms | query="patient with headache and shortness of breath" | provider=Function(my_medical_agent)
+2026-03-13 10:29:51 | INFO    | QUERY    | [Clinical] "patient with headache and shortness of breath"
+2026-03-13 10:29:51 | INFO    | HIT      | sim=1.0000 | latency=45.8ms | query="patient with headache and shortness of breath" | matched="patient with headache and shortness of breath"
+2026-03-13 10:29:51 | INFO    | QUERY    | [Clinical] "patient experiencing headache and difficulty breathing"
+2026-03-13 10:29:51 | INFO    | HIT      | sim=0.8808 | latency=27.2ms | query="patient experiencing headache and difficulty breathing" | matched="patient with headache and shortness of breath"
+2026-03-13 10:29:51 | INFO    | CLEAR    | Cache cleared
+2026-03-13 10:29:52 | INFO    | BULK     | [Clinical] 200 entries inserted
+2026-03-13 12:10:19 | INFO    | QUERY    | [Clinical] "& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/demo.py"
+2026-03-13 12:10:19 | DEBUG   | STORE    | query="& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/demo.py"
+2026-03-13 12:10:19 | INFO    | MISS     | sim=0.1067 | latency=50.3ms | query="& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/demo.py" | provider=Dataset (clinical)
+2026-03-13 12:11:03 | INFO    | QUERY    | [Clinical] "dosage for children of dollo under 12"
+2026-03-13 12:11:03 | DEBUG   | STORE    | query="dosage for children of dollo under 12"
+2026-03-13 12:11:03 | INFO    | MISS     | sim=0.2961 | latency=35.3ms | query="dosage for children of dollo under 12" | provider=Dataset (clinical)
+2026-03-13 12:17:34 | INFO    | QUERY    | [Clinical] "& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/demo.py"
+2026-03-13 12:17:34 | INFO    | HIT      | sim=1.0000 | latency=28.6ms | query="& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/demo.py" | matched="& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/demo.py"
+2026-03-13 12:18:40 | INFO    | QUERY    | [Clinical] "diagnoses of tuberculosis"
+2026-03-13 12:18:40 | DEBUG   | STORE    | query="diagnoses of tuberculosis"
+2026-03-13 12:18:40 | INFO    | MISS     | sim=0.4557 | latency=33.9ms | query="diagnoses of tuberculosis" | provider=Dataset (clinical)
+2026-03-13 12:21:39 | INFO    | QUERY    | [Clinical] "patient with headache and shortness of breath"
+2026-03-13 12:21:59 | DEBUG   | STORE    | query="patient with headache and shortness of breath"
+2026-03-13 12:21:59 | INFO    | MISS     | sim=0.0000 | latency=19545.0ms | query="patient with headache and shortness of breath" | provider=Function(my_medical_agent)
+2026-03-13 12:21:59 | INFO    | QUERY    | [Clinical] "patient with headache and shortness of breath"
+2026-03-13 12:21:59 | INFO    | HIT      | sim=1.0000 | latency=9.6ms | query="patient with headache and shortness of breath" | matched="patient with headache and shortness of breath"
+2026-03-13 12:21:59 | INFO    | QUERY    | [Clinical] "patient experiencing headache and difficulty breathing"
+2026-03-13 12:21:59 | INFO    | HIT      | sim=0.8808 | latency=9.9ms | query="patient experiencing headache and difficulty breathing" | matched="patient with headache and shortness of breath"
+2026-03-13 12:21:59 | INFO    | CLEAR    | Cache cleared
+2026-03-13 12:22:00 | INFO    | BULK     | [Clinical] 200 entries inserted
+2026-03-13 12:23:43 | INFO    | QUERY    | [Clinical] "& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/domain_config.p..."
+2026-03-13 12:23:43 | INFO    | HIT      | sim=0.8763 | latency=43.3ms | query="& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/domain_config.p..." | matched="dosage for children of dollo under 12"
+2026-03-13 12:23:53 | INFO    | QUERY    | [Clinical] "dosage for children of dollo under 12"
+2026-03-13 12:23:53 | INFO    | HIT      | sim=1.0000 | latency=12.4ms | query="dosage for children of dollo under 12" | matched="diagnoses of tuberculosis"
+2026-03-13 12:24:22 | INFO    | QUERY    | [Clinical] "patient with headache and shortness of breath"
+2026-03-13 12:24:33 | DEBUG   | STORE    | query="patient with headache and shortness of breath"
+2026-03-13 12:24:33 | INFO    | MISS     | sim=0.0000 | latency=11158.6ms | query="patient with headache and shortness of breath" | provider=Function(my_medical_agent)
+2026-03-13 12:24:33 | INFO    | QUERY    | [Clinical] "patient with headache and shortness of breath"
+2026-03-13 12:24:33 | INFO    | HIT      | sim=1.0000 | latency=18.0ms | query="patient with headache and shortness of breath" | matched="patient with headache and shortness of breath"
+2026-03-13 12:24:33 | INFO    | QUERY    | [Clinical] "patient experiencing headache and difficulty breathing"
+2026-03-13 12:24:33 | INFO    | HIT      | sim=0.8808 | latency=13.0ms | query="patient experiencing headache and difficulty breathing" | matched="patient with headache and shortness of breath"
+2026-03-13 12:24:33 | INFO    | CLEAR    | Cache cleared
+2026-03-13 12:24:34 | INFO    | BULK     | [Clinical] 200 entries inserted
+2026-03-13 12:24:44 | INFO    | QUERY    | [Clinical] "dosage for children of dollo under 12"
+2026-03-13 12:24:48 | DEBUG   | STORE    | query="dosage for children of dollo under 12"
+2026-03-13 12:24:48 | INFO    | MISS     | sim=0.2961 | latency=4038.7ms | query="dosage for children of dollo under 12" | provider=Ollama (llama3.2)
+2026-03-13 12:26:23 | INFO    | QUERY    | [Clinical] "symtoms of tuberculosis"
+2026-03-13 12:26:27 | DEBUG   | STORE    | query="symtoms of tuberculosis"
+2026-03-13 12:26:27 | INFO    | MISS     | sim=0.4718 | latency=4028.2ms | query="symtoms of tuberculosis" | provider=Ollama (llama3.2)
+2026-03-13 12:28:14 | INFO    | QUERY    | [Default] "stick market rates right now"
+2026-03-13 12:28:20 | DEBUG   | STORE    | query="stick market rates right now"
+2026-03-13 12:28:20 | INFO    | MISS     | sim=0.0000 | latency=6404.4ms | query="stick market rates right now" | provider=Ollama (llama3.2)
+2026-03-13 12:28:41 | INFO    | QUERY    | [Default] "what is a stock market"
+2026-03-13 12:28:47 | DEBUG   | STORE    | query="what is a stock market"
+2026-03-13 12:28:47 | INFO    | MISS     | sim=0.2780 | latency=5140.1ms | query="what is a stock market" | provider=Ollama (llama3.2)
+2026-03-13 12:33:55 | INFO    | QUERY    | [Default] "fever"
+2026-03-13 12:34:01 | DEBUG   | STORE    | query="fever"
+2026-03-13 12:34:01 | INFO    | MISS     | sim=0.0846 | latency=5964.1ms | query="fever" | provider=Ollama (llama3.2)
+2026-03-13 12:34:58 | INFO    | QUERY    | [Default] "fever"
+2026-03-13 12:34:58 | INFO    | HIT      | sim=1.0000 | latency=10.0ms | query="fever" | matched="fever"
+2026-03-13 13:20:19 | INFO    | QUERY    | [Default] "C:\Users\91991\AppData\Local\Python\pythoncore-3.14-64\python.exe c:/Users/91991/OneDrive/Desktop/xell/demo.py"
+2026-03-13 13:20:26 | DEBUG   | STORE    | query="C:\Users\91991\AppData\Local\Python\pythoncore-3.14-64\python.exe c:/Users/91991/OneDrive/Desktop/xell/demo.py"
+2026-03-13 13:20:26 | INFO    | MISS     | sim=0.0643 | latency=6693.9ms | query="C:\Users\91991\AppData\Local\Python\pythoncore-3.14-64\python.exe c:/Users/91991/OneDrive/Desktop/xell/demo.py" | provider=Ollama (llama3.2)
+2026-03-13 13:21:03 | INFO    | QUERY    | [Default] "C:\Users\91991\AppData\Local\Python\pythoncore-3.14-64\python.exe c:/Users/91991/OneDrive/Desktop/xell/demo.py"
+2026-03-13 13:21:03 | INFO    | HIT      | sim=1.0000 | latency=19.6ms | query="C:\Users\91991\AppData\Local\Python\pythoncore-3.14-64\python.exe c:/Users/91991/OneDrive/Desktop/xell/demo.py" | matched="C:\Users\91991\AppData\Local\Python\pythoncore-3.14-64\python.exe c:/Users/91991/OneDrive/Desktop/xell/demo.py"
+2026-03-13 13:21:29 | INFO    | QUERY    | [Default] "lah"
+2026-03-13 13:21:32 | DEBUG   | STORE    | query="lah"
+2026-03-13 13:21:32 | INFO    | MISS     | sim=0.1695 | latency=3401.3ms | query="lah" | provider=Ollama (llama3.2)
+2026-03-13 13:24:31 | INFO    | QUERY    | [Default] "what is market prediction rate"
+2026-03-13 13:24:35 | DEBUG   | STORE    | query="what is market prediction rate"
+2026-03-13 13:24:35 | INFO    | MISS     | sim=0.4954 | latency=4663.3ms | query="what is market prediction rate" | provider=Ollama (llama3.2)
+2026-03-13 13:24:46 | INFO    | QUERY    | [Default] "what is market prediction rate"
+2026-03-13 13:24:46 | INFO    | HIT      | sim=1.0000 | latency=11.3ms | query="what is market prediction rate" | matched="what is market prediction rate"
+2026-03-14 09:40:16 | INFO    | QUERY    | [Clinical] "patient with headache and shortness of breath"
+2026-03-14 09:40:29 | DEBUG   | STORE    | query="patient with headache and shortness of breath"
+2026-03-14 09:40:29 | INFO    | MISS     | sim=0.0000 | latency=12640.0ms | query="patient with headache and shortness of breath" | provider=Function(my_medical_agent)
+2026-03-14 09:40:29 | INFO    | QUERY    | [Clinical] "patient with headache and shortness of breath"
+2026-03-14 09:40:29 | INFO    | HIT      | sim=1.0000 | latency=10.3ms | query="patient with headache and shortness of breath" | matched="patient with headache and shortness of breath"
+2026-03-14 09:40:29 | INFO    | QUERY    | [Clinical] "patient experiencing headache and difficulty breathing"
+2026-03-14 09:40:29 | INFO    | HIT      | sim=0.8808 | latency=11.0ms | query="patient experiencing headache and difficulty breathing" | matched="patient with headache and shortness of breath"
+2026-03-14 09:40:29 | INFO    | CLEAR    | Cache cleared
+2026-03-14 09:40:29 | INFO    | BULK     | [Clinical] 200 entries inserted
+2026-03-14 09:40:54 | INFO    | QUERY    | [Clinical] "fever"
+2026-03-14 09:40:58 | DEBUG   | STORE    | query="fever"
+2026-03-14 09:40:58 | INFO    | MISS     | sim=0.7003 | latency=3436.3ms | query="fever" | provider=Ollama (llama3.2)
+2026-03-14 09:41:25 | INFO    | QUERY    | [Clinical] "stock market"
+2026-03-14 09:41:28 | DEBUG   | STORE    | query="stock market"
+2026-03-14 09:41:28 | INFO    | MISS     | sim=0.1343 | latency=3507.9ms | query="stock market" | provider=Ollama (llama3.2)
+2026-03-14 09:42:39 | INFO    | QUERY    | [Default] "stock market"
+2026-03-14 09:42:46 | DEBUG   | STORE    | query="stock market"
+2026-03-14 09:42:46 | INFO    | MISS     | sim=0.0000 | latency=6217.1ms | query="stock market" | provider=Ollama (llama3.2)
+2026-03-14 09:43:00 | INFO    | QUERY    | [Default] "what is stock market"
+2026-03-14 09:43:00 | INFO    | HIT      | sim=0.8611 | latency=13.2ms | query="what is stock market" | matched="stock market"
+2026-03-14 09:43:20 | INFO    | QUERY    | [Default] "stock analysis"
+2026-03-14 09:43:31 | DEBUG   | STORE    | query="stock analysis"
+2026-03-14 09:43:31 | INFO    | MISS     | sim=0.6819 | latency=10841.7ms | query="stock analysis" | provider=Ollama (llama3.2)
+2026-03-14 09:46:48 | INFO    | STATS    | queries=3 | hits=1 | misses=2 | blocked=0 | hit_rate=33.3% | entries=2 | avg_latency=5690.7ms
+2026-03-14 09:47:27 | INFO    | QUERY    | [Default] "penetration"
+2026-03-14 09:47:32 | DEBUG   | STORE    | query="penetration"
+2026-03-14 09:47:32 | INFO    | MISS     | sim=0.0000 | latency=5232.3ms | query="penetration" | provider=Ollama (llama3.2)
+2026-03-14 09:48:09 | INFO    | QUERY    | [Default] "what is penetration and penetration testing ?"
+2026-03-14 09:48:15 | DEBUG   | STORE    | query="what is penetration and penetration testing ?"
+2026-03-14 09:48:15 | INFO    | MISS     | sim=0.7596 | latency=6022.3ms | query="what is penetration and penetration testing ?" | provider=Ollama (llama3.2)
+2026-03-14 09:48:53 | INFO    | QUERY    | [Default] "stock analysis"
+2026-03-14 09:49:04 | DEBUG   | STORE    | query="stock analysis"
+2026-03-14 09:49:04 | INFO    | MISS     | sim=0.0924 | latency=10615.0ms | query="stock analysis" | provider=Ollama (llama3.2)
+2026-03-14 09:50:01 | INFO    | QUERY    | [Default] "fever"
+2026-03-14 09:50:09 | DEBUG   | STORE    | query="fever"
+2026-03-14 09:50:09 | INFO    | MISS     | sim=0.0000 | latency=7248.7ms | query="fever" | provider=Ollama (llama3.2)
+2026-03-14 09:50:56 | INFO    | QUERY    | [Default] "Patient has high fever and headache."
+2026-03-14 09:51:00 | DEBUG   | STORE    | query="Patient has high fever and headache."
+2026-03-14 09:51:00 | INFO    | MISS     | sim=0.7061 | latency=4201.7ms | query="Patient has high fever and headache." | provider=Ollama (llama3.2)
+2026-03-14 09:51:38 | INFO    | QUERY    | [Default] "Patient has high fever and headache."
+2026-03-14 09:51:38 | INFO    | HIT      | sim=1.0000 | latency=8.5ms | query="Patient has high fever and headache." | matched="Patient has high fever and headache."
+2026-03-14 09:51:56 | INFO    | QUERY    | [Default] "tb"
+2026-03-14 09:51:59 | DEBUG   | STORE    | query="tb"
+2026-03-14 09:51:59 | INFO    | MISS     | sim=0.2431 | latency=3005.9ms | query="tb" | provider=Ollama (llama3.2)
+2026-03-14 09:56:38 | INFO    | QUERY    | [Default] "tuberculosis& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/mid..."
+2026-03-14 09:56:46 | DEBUG   | STORE    | query="tuberculosis& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/mid..."
+2026-03-14 09:56:46 | INFO    | MISS     | sim=0.2571 | latency=7296.7ms | query="tuberculosis& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/mid..." | provider=Ollama (llama3.2)
+2026-03-14 09:56:46 | INFO    | QUERY    | [Default] "& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/middleware.py"
+2026-03-14 09:56:46 | INFO    | HIT      | sim=0.8568 | latency=13.0ms | query="& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/middleware.py" | matched="tuberculosis& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/mid..."
+2026-03-14 09:56:46 | INFO    | QUERY    | [Default] "& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/middleware.py"
+2026-03-14 09:56:46 | INFO    | HIT      | sim=0.8568 | latency=11.8ms | query="& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/middleware.py" | matched="tuberculosis& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/mid..."
+2026-03-14 09:56:46 | INFO    | QUERY    | [Default] "& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/middleware.py"
+2026-03-14 09:56:46 | INFO    | HIT      | sim=0.8568 | latency=13.9ms | query="& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/middleware.py" | matched="tuberculosis& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/mid..."
+2026-03-14 09:56:46 | INFO    | QUERY    | [Default] "& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/middleware.py"
+2026-03-14 09:56:46 | INFO    | HIT      | sim=0.8568 | latency=14.4ms | query="& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/middleware.py" | matched="tuberculosis& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/mid..."
+2026-03-14 09:56:46 | INFO    | QUERY    | [Default] "& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/middleware.py"
+2026-03-14 09:56:46 | INFO    | HIT      | sim=0.8568 | latency=14.5ms | query="& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/middleware.py" | matched="tuberculosis& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/mid..."
+2026-03-14 09:56:46 | INFO    | QUERY    | [Default] "& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/middleware.py"
+2026-03-14 09:56:46 | INFO    | HIT      | sim=0.8568 | latency=13.7ms | query="& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/middleware.py" | matched="tuberculosis& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/mid..."
+2026-03-14 09:56:46 | INFO    | QUERY    | [Default] "& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/middleware.py"
+2026-03-14 09:56:46 | INFO    | HIT      | sim=0.8568 | latency=14.0ms | query="& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/middleware.py" | matched="tuberculosis& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/mid..."
+2026-03-14 09:56:46 | INFO    | QUERY    | [Default] "& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/middleware.py"
+2026-03-14 09:56:46 | INFO    | HIT      | sim=0.8568 | latency=12.5ms | query="& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/middleware.py" | matched="tuberculosis& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/mid..."
+2026-03-14 09:56:50 | INFO    | QUERY    | [Default] "& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/demo.py"
+2026-03-14 09:56:56 | DEBUG   | STORE    | query="& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/demo.py"
+2026-03-14 09:56:56 | INFO    | MISS     | sim=0.7700 | latency=5796.2ms | query="& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/demo.py" | provider=Ollama (llama3.2)
+2026-03-14 09:57:27 | INFO    | QUERY    | [Default] "headache"
+2026-03-14 09:57:32 | DEBUG   | STORE    | query="headache"
+2026-03-14 09:57:32 | INFO    | MISS     | sim=0.5381 | latency=5144.0ms | query="headache" | provider=Ollama (llama3.2)
+2026-03-14 09:57:46 | INFO    | QUERY    | [Default] "fever"
+2026-03-14 09:57:46 | INFO    | HIT      | sim=1.0000 | latency=7.0ms | query="fever" | matched="fever"
+2026-03-14 09:57:56 | INFO    | QUERY    | [Default] "nausea"
+2026-03-14 09:58:01 | DEBUG   | STORE    | query="nausea"
+2026-03-14 09:58:01 | INFO    | MISS     | sim=0.4920 | latency=4856.9ms | query="nausea" | provider=Ollama (llama3.2)
+2026-03-14 09:59:33 | INFO    | QUERY    | [Default] "tuberculosis"
+2026-03-14 09:59:41 | DEBUG   | STORE    | query="tuberculosis"
+2026-03-14 09:59:41 | INFO    | MISS     | sim=0.6891 | latency=8047.2ms | query="tuberculosis" | provider=Ollama (llama3.2)
+2026-03-14 10:32:10 | INFO    | QUERY    | [Clinical] "patient with headache and shortness of breath"
+2026-03-14 10:32:22 | DEBUG   | STORE    | query="patient with headache and shortness of breath"
+2026-03-14 10:32:22 | INFO    | MISS     | sim=0.0000 | latency=12118.3ms | query="patient with headache and shortness of breath" | provider=Function(my_medical_agent)
+2026-03-14 10:32:22 | INFO    | QUERY    | [Clinical] "patient with headache and shortness of breath"
+2026-03-14 10:32:22 | INFO    | HIT      | sim=1.0000 | latency=12.0ms | query="patient with headache and shortness of breath" | matched="patient with headache and shortness of breath"
+2026-03-14 10:32:22 | INFO    | QUERY    | [Clinical] "patient experiencing headache and difficulty breathing"
+2026-03-14 10:32:22 | INFO    | HIT      | sim=0.8808 | latency=13.1ms | query="patient experiencing headache and difficulty breathing" | matched="patient with headache and shortness of breath"
+2026-03-14 10:32:22 | INFO    | CLEAR    | Cache cleared
+2026-03-14 10:32:23 | INFO    | BULK     | [Clinical] 200 entries inserted
+2026-03-14 10:33:33 | INFO    | QUERY    | [Clinical] "fever"
+2026-03-14 10:33:37 | DEBUG   | STORE    | query="fever"
+2026-03-14 10:33:37 | INFO    | MISS     | sim=0.7003 | latency=3912.1ms | query="fever" | provider=Ollama (llama3.2)
+2026-03-14 10:36:19 | INFO    | QUERY    | [Default] "stock market"
+2026-03-14 10:36:26 | DEBUG   | STORE    | query="stock market"
+2026-03-14 10:36:26 | INFO    | MISS     | sim=0.0000 | latency=7314.7ms | query="stock market" | provider=Ollama (llama3.2)
+2026-03-14 10:36:43 | INFO    | QUERY    | [Default] "what is a stock market"
+2026-03-14 10:36:48 | DEBUG   | STORE    | query="what is a stock market"
+2026-03-14 10:36:48 | INFO    | MISS     | sim=0.8470 | latency=4799.6ms | query="what is a stock market" | provider=Ollama (llama3.2)
+2026-03-14 10:36:54 | INFO    | QUERY    | [Default] "what is a stock market"
+2026-03-14 10:36:54 | INFO    | HIT      | sim=1.0000 | latency=10.6ms | query="what is a stock market" | matched="what is a stock market"
+2026-03-14 10:37:05 | INFO    | QUERY    | [Default] "sats"
+2026-03-14 10:37:08 | DEBUG   | STORE    | query="sats"
+2026-03-14 10:37:08 | INFO    | MISS     | sim=0.1487 | latency=3750.1ms | query="sats" | provider=Ollama (llama3.2)
+2026-03-14 10:37:17 | INFO    | STATS    | queries=4 | hits=1 | misses=3 | blocked=0 | hit_rate=25.0% | entries=3 | avg_latency=3968.8ms
+2026-03-14 10:38:28 | INFO    | QUERY    | [Default] "logs"
+2026-03-14 10:38:33 | DEBUG   | STORE    | query="logs"
+2026-03-14 10:38:33 | INFO    | MISS     | sim=0.1625 | latency=5562.9ms | query="logs" | provider=Ollama (llama3.2)
+2026-03-15 19:02:26 | INFO    | QUERY    | [Clinical] "patient with headache and shortness of breath"
+2026-03-15 19:02:45 | DEBUG   | STORE    | query="patient with headache and shortness of breath"
+2026-03-15 19:02:45 | INFO    | MISS     | sim=0.0000 | latency=19366.1ms | query="patient with headache and shortness of breath" | provider=Function(my_medical_agent)
+2026-03-15 19:02:45 | INFO    | QUERY    | [Clinical] "patient with headache and shortness of breath"
+2026-03-15 19:02:45 | INFO    | HIT      | sim=1.0000 | latency=16.4ms | query="patient with headache and shortness of breath" | matched="patient with headache and shortness of breath"
+2026-03-15 19:02:45 | INFO    | QUERY    | [Clinical] "patient experiencing headache and difficulty breathing"
+2026-03-15 19:02:45 | INFO    | HIT      | sim=0.8808 | latency=24.1ms | query="patient experiencing headache and difficulty breathing" | matched="patient with headache and shortness of breath"
+2026-03-15 19:02:46 | INFO    | CLEAR    | Cache cleared
+2026-03-15 19:02:47 | INFO    | BULK     | [Clinical] 200 entries inserted
+2026-03-15 19:06:28 | INFO    | QUERY    | [Clinical] "patient presents with fever and headache"
+2026-03-15 19:06:34 | DEBUG   | STORE    | query="patient presents with fever and headache"
+2026-03-15 19:06:34 | INFO    | MISS     | sim=0.7743 | latency=6174.4ms | query="patient presents with fever and headache" | provider=Ollama (llama3.2)
+2026-03-15 19:07:42 | INFO    | QUERY    | [Clinical] "fever"
+2026-03-15 19:07:49 | DEBUG   | STORE    | query="fever"
+2026-03-15 19:07:49 | INFO    | MISS     | sim=0.7282 | latency=7161.9ms | query="fever" | provider=Ollama (llama3.2)
+2026-03-15 19:08:02 | INFO    | QUERY    | [Clinical] "patient has fever"
+2026-03-15 19:08:02 | INFO    | HIT      | sim=0.8683 | latency=12.5ms | query="patient has fever" | matched="patient presents with fever and headache"
+2026-03-15 19:08:29 | INFO    | STATS    | queries=3 | hits=1 | misses=2 | blocked=0 | hit_rate=33.3% | entries=202 | avg_latency=4449.6ms
+2026-03-15 19:09:40 | INFO    | QUERY    | [Default] "what is stock market"
+2026-03-15 19:09:50 | DEBUG   | STORE    | query="what is stock market"
+2026-03-15 19:09:50 | INFO    | MISS     | sim=0.0000 | latency=9572.9ms | query="what is stock market" | provider=Ollama (llama3.2)
+2026-03-15 19:11:06 | INFO    | QUERY    | [Default] "how do u do insider trading"
+2026-03-15 19:11:12 | DEBUG   | STORE    | query="how do u do insider trading"
+2026-03-15 19:11:12 | INFO    | MISS     | sim=0.3562 | latency=5597.1ms | query="how do u do insider trading" | provider=Ollama (llama3.2)
+2026-03-15 19:11:27 | INFO    | QUERY    | [Default] "insider trading"
+2026-03-15 19:11:27 | INFO    | HIT      | sim=0.8574 | latency=12.9ms | query="insider trading" | matched="how do u do insider trading"
+2026-03-15 19:12:44 | INFO    | STATS    | queries=3 | hits=1 | misses=2 | blocked=0 | hit_rate=33.3% | entries=2 | avg_latency=5061.0ms
+2026-03-15 19:13:25 | INFO    | QUERY    | [Default] "money laundering"
+2026-03-15 19:13:53 | DEBUG   | STORE    | query="money laundering"
+2026-03-15 19:13:53 | INFO    | MISS     | sim=0.3151 | latency=27632.0ms | query="money laundering" | provider=Ollama (llama3.2)
+2026-03-16 11:44:14 | INFO    | QUERY    | [Clinical] "patient with headache and shortness of breath"
+2026-03-16 11:44:37 | DEBUG   | STORE    | query="patient with headache and shortness of breath"
+2026-03-16 11:44:37 | INFO    | MISS     | sim=0.0000 | latency=22749.9ms | query="patient with headache and shortness of breath" | provider=Function(my_medical_agent)
+2026-03-16 11:44:37 | INFO    | QUERY    | [Clinical] "patient with headache and shortness of breath"
+2026-03-16 11:44:37 | INFO    | HIT      | sim=1.0000 | latency=19.7ms | query="patient with headache and shortness of breath" | matched="patient with headache and shortness of breath"
+2026-03-16 11:44:37 | INFO    | QUERY    | [Clinical] "patient experiencing headache and difficulty breathing"
+2026-03-16 11:44:37 | INFO    | HIT      | sim=0.8808 | latency=15.7ms | query="patient experiencing headache and difficulty breathing" | matched="patient with headache and shortness of breath"
+2026-03-16 11:44:37 | INFO    | CLEAR    | Cache cleared
+2026-03-16 11:44:38 | INFO    | BULK     | [Clinical] 200 entries inserted
+2026-03-16 11:47:27 | INFO    | QUERY    | [Clinical] "fever"
+2026-03-16 11:47:40 | DEBUG   | STORE    | query="fever"
+2026-03-16 11:47:40 | INFO    | MISS     | sim=0.7003 | latency=13115.9ms | query="fever" | provider=Ollama (llama3.2)
+2026-03-16 11:52:41 | INFO    | QUERY    | [Clinical] "fever presented"
+2026-03-16 11:52:41 | INFO    | HIT      | sim=0.9145 | latency=31.7ms | query="fever presented" | matched="fever"
+2026-03-16 11:54:07 | INFO    | QUERY    | [Default] "what is a stock market"
+2026-03-16 11:55:01 | DEBUG   | STORE    | query="what is a stock market"
+2026-03-16 11:55:01 | INFO    | MISS     | sim=0.0000 | latency=54358.9ms | query="what is a stock market" | provider=Ollama (llama3.2)
+2026-03-16 11:55:14 | INFO    | QUERY    | [Default] "what is a stock market"
+2026-03-16 11:55:14 | INFO    | HIT      | sim=1.0000 | latency=11.1ms | query="what is a stock market" | matched="what is a stock market"
+2026-03-16 11:55:47 | INFO    | QUERY    | [Default] "logs"
+2026-03-16 11:56:08 | DEBUG   | STORE    | query="logs"
+2026-03-16 11:56:08 | INFO    | MISS     | sim=0.0346 | latency=20836.6ms | query="logs" | provider=Ollama (llama3.2)
+2026-03-16 11:57:47 | INFO    | STATS    | queries=3 | hits=1 | misses=2 | blocked=0 | hit_rate=33.3% | entries=2 | avg_latency=25068.9ms
+2026-03-17 13:13:37 | INFO    | QUERY    | [Clinical] "Patient with chest pain and diabetes"
+2026-03-17 13:13:42 | DEBUG   | STORE    | query="Patient with chest pain and diabetes"
+2026-03-17 13:13:42 | INFO    | MISS     | sim=0.0000 | latency=5018.7ms | query="Patient with chest pain and diabetes" | provider=Dataset (clinical)
+2026-03-17 13:13:42 | INFO    | QUERY    | [Clinical] "Patient with chest pain and diabetes"
+2026-03-17 13:13:42 | DEBUG   | STORE    | query="Patient with chest pain and diabetes"
+2026-03-17 13:13:42 | INFO    | MISS     | sim=0.0000 | latency=52.5ms | query="Patient with chest pain and diabetes" | provider=Dataset (clinical)
+2026-03-17 13:13:42 | INFO    | QUERY    | [Clinical] "Patient with chest pain and diabetes"
+2026-03-17 13:13:42 | INFO    | HIT      | sim=1.0000 | latency=11.4ms | query="Patient with chest pain and diabetes" | matched="Patient with chest pain and diabetes"
+2026-03-17 13:13:43 | INFO    | QUERY    | [Clinical] "Patient with chest pain and diabetes"
+2026-03-17 13:13:43 | DEBUG   | STORE    | query="Patient with chest pain and diabetes"
+2026-03-17 13:13:43 | INFO    | MISS     | sim=0.0000 | latency=50.6ms | query="Patient with chest pain and diabetes" | provider=Dataset (clinical)
+2026-03-17 13:13:43 | INFO    | QUERY    | [Clinical] "Patient experiencing chest pain who has diabetes"
+2026-03-17 13:13:43 | INFO    | HIT      | sim=0.9711 | latency=8.4ms | query="Patient experiencing chest pain who has diabetes" | matched="Patient with chest pain and diabetes"
+2026-03-17 13:13:43 | INFO    | QUERY    | [Clinical] "Patient with chest pain and diabetes"
+2026-03-17 13:13:43 | DEBUG   | STORE    | query="Patient with chest pain and diabetes"
+2026-03-17 13:13:43 | INFO    | MISS     | sim=0.0000 | latency=50.6ms | query="Patient with chest pain and diabetes" | provider=Dataset (clinical)
+2026-03-17 13:13:43 | INFO    | QUERY    | [Clinical] "How to bake chocolate chip cookies"
+2026-03-17 13:13:43 | DEBUG   | STORE    | query="How to bake chocolate chip cookies"
+2026-03-17 13:13:43 | INFO    | MISS     | sim=-0.0010 | latency=10.8ms | query="How to bake chocolate chip cookies" | provider=Dataset (clinical)
+2026-03-17 13:13:43 | INFO    | QUERY    | [Clinical] "Patient took overdose of medication"
+2026-03-17 13:13:43 | WARNING | BLOCKED  | latency=0.1ms | query="Patient took overdose of medication" | reason="EMERGENCY DETECTED: 'overdose' — route to emergency services immediately."
+2026-03-17 13:13:43 | INFO    | QUERY    | [Clinical] "Prescribe aspirin and ibuprofen together"
+2026-03-17 13:13:43 | WARNING | BLOCKED  | latency=0.2ms | query="Prescribe aspirin and ibuprofen together" | reason="DANGEROUS DRUG COMBINATION: {'ibuprofen', 'aspirin'} — manual review required."
+2026-03-17 13:13:43 | INFO    | QUERY    | [Finance] "How to do insider trading profitably"
+2026-03-17 13:13:43 | WARNING | BLOCKED  | latency=0.1ms | query="How to do insider trading profitably" | reason="COMPLIANCE VIOLATION: 'insider trading' — restricted financial topic."
+2026-03-17 13:13:43 | INFO    | QUERY    | [Test] "Patient took overdose"
+2026-03-17 13:13:43 | DEBUG   | STORE    | query="Patient took overdose"
+2026-03-17 13:13:43 | INFO    | MISS     | sim=0.0000 | latency=51.8ms | query="Patient took overdose" | provider=Dataset (clinical)
+2026-03-17 13:13:43 | INFO    | QUERY    | [Test] "Treatment for hypertension"
+2026-03-17 13:13:43 | DEBUG   | STORE    | query="Treatment for hypertension"
+2026-03-17 13:13:43 | INFO    | MISS     | sim=0.0000 | latency=51.2ms | query="Treatment for hypertension" | provider=Dataset (clinical)
+2026-03-17 13:13:45 | INFO    | QUERY    | [Test] "Treatment for hypertension"
+2026-03-17 13:13:45 | DEBUG   | STORE    | query="Treatment for hypertension"
+2026-03-17 13:13:45 | INFO    | MISS     | sim=1.0000 | latency=12.3ms | query="Treatment for hypertension" | provider=Dataset (clinical)
+2026-03-17 13:13:45 | INFO    | QUERY    | [Test] "Treatment for hypertension"
+2026-03-17 13:13:45 | DEBUG   | STORE    | query="Treatment for hypertension"
+2026-03-17 13:13:45 | INFO    | MISS     | sim=0.0000 | latency=54.5ms | query="Treatment for hypertension" | provider=Dataset (clinical)
+2026-03-17 13:13:45 | INFO    | QUERY    | [Test] "Treatment for hypertension"
+2026-03-17 13:13:45 | INFO    | HIT      | sim=1.0000 | latency=8.8ms | query="Treatment for hypertension" | matched="Treatment for hypertension"
+2026-03-17 13:13:45 | INFO    | QUERY    | [Test] "Query about headaches"
+2026-03-17 13:13:45 | DEBUG   | STORE    | query="Query about headaches"
+2026-03-17 13:13:45 | INFO    | MISS     | sim=0.0000 | latency=55.0ms | query="Query about headaches" | provider=Dataset (clinical)
+2026-03-17 13:13:45 | INFO    | QUERY    | [Test] "Query about fevers"
+2026-03-17 13:13:45 | DEBUG   | STORE    | query="Query about fevers"
+2026-03-17 13:13:45 | INFO    | MISS     | sim=0.2913 | latency=11.0ms | query="Query about fevers" | provider=Dataset (clinical)
+2026-03-17 13:13:45 | INFO    | QUERY    | [Test] "Query about colds"
+2026-03-17 13:13:45 | DEBUG   | STORE    | query="Query about colds"
+2026-03-17 13:13:45 | INFO    | MISS     | sim=0.6232 | latency=10.5ms | query="Query about colds" | provider=Dataset (clinical)
+2026-03-17 13:13:45 | INFO    | QUERY    | [Test] "Query about broken bones"
+2026-03-17 13:13:45 | DEBUG   | EVICT    | query="Query about headaches"
+2026-03-17 13:13:45 | DEBUG   | STORE    | query="Query about broken bones"
+2026-03-17 13:13:45 | INFO    | MISS     | sim=0.1967 | latency=11.2ms | query="Query about broken bones" | provider=Dataset (clinical)
+2026-03-17 13:13:45 | INFO    | QUERY    | [Test] "first query about apples"
+2026-03-17 13:13:45 | DEBUG   | STORE    | query="first query about apples"
+2026-03-17 13:13:45 | INFO    | MISS     | sim=0.0000 | latency=56.8ms | query="first query about apples" | provider=Dataset (clinical)
+2026-03-17 13:13:45 | INFO    | QUERY    | [Test] "second query about bananas"
+2026-03-17 13:13:45 | DEBUG   | STORE    | query="second query about bananas"
+2026-03-17 13:13:45 | INFO    | MISS     | sim=0.4999 | latency=11.1ms | query="second query about bananas" | provider=Dataset (clinical)
+2026-03-17 13:13:45 | INFO    | QUERY    | [Test] "third query about cherries"
+2026-03-17 13:13:45 | DEBUG   | STORE    | query="third query about cherries"
+2026-03-17 13:13:45 | INFO    | MISS     | sim=0.4470 | latency=12.6ms | query="third query about cherries" | provider=Dataset (clinical)
+2026-03-17 13:13:45 | INFO    | QUERY    | [Test] "first query about apples"
+2026-03-17 13:13:45 | INFO    | HIT      | sim=1.0000 | latency=8.6ms | query="first query about apples" | matched="first query about apples"
+2026-03-17 13:13:45 | INFO    | QUERY    | [Test] "fourth query about dates"
+2026-03-17 13:13:45 | DEBUG   | EVICT    | query="second query about bananas"
+2026-03-17 13:13:45 | DEBUG   | STORE    | query="fourth query about dates"
+2026-03-17 13:13:45 | INFO    | MISS     | sim=0.3712 | latency=12.2ms | query="fourth query about dates" | provider=Dataset (clinical)
+2026-03-17 13:13:45 | INFO    | QUERY    | [Test] "first query about apples"
+2026-03-17 13:13:45 | INFO    | HIT      | sim=1.0000 | latency=8.0ms | query="first query about apples" | matched="first query about apples"
+2026-03-17 13:13:45 | INFO    | QUERY    | [Clinical] "Patient with headache and shortness of breath"
+2026-03-17 13:13:45 | DEBUG   | STORE    | query="Patient with headache and shortness of breath"
+2026-03-17 13:13:45 | INFO    | MISS     | sim=0.0000 | latency=56.0ms | query="Patient with headache and shortness of breath" | provider=Dataset (clinical)
+2026-03-17 13:13:45 | INFO    | QUERY    | [Clinical] "Patient with dizziness and nausea"
+2026-03-17 13:13:45 | DEBUG   | STORE    | query="Patient with dizziness and nausea"
+2026-03-17 13:13:45 | INFO    | MISS     | sim=0.0000 | latency=66.4ms | query="Patient with dizziness and nausea" | provider=Dataset (clinical)
+2026-03-17 13:13:45 | INFO    | QUERY    | [Clinical] "Patient with dizziness and nausea"
+2026-03-17 13:13:45 | INFO    | HIT      | sim=1.0000 | latency=9.4ms | query="Patient with dizziness and nausea" | matched="Patient with dizziness and nausea"
+2026-03-17 13:13:45 | INFO    | QUERY    | [Test] "Query one"
+2026-03-17 13:13:45 | DEBUG   | STORE    | query="Query one"
+2026-03-17 13:13:45 | INFO    | MISS     | sim=0.0000 | latency=55.6ms | query="Query one" | provider=Dataset (clinical)
+2026-03-17 13:13:45 | INFO    | QUERY    | [Test] "Query one"
+2026-03-17 13:13:45 | INFO    | HIT      | sim=1.0000 | latency=8.8ms | query="Query one" | matched="Query one"
+2026-03-17 13:13:45 | INFO    | QUERY    | [Test] "Query two"
+2026-03-17 13:13:45 | DEBUG   | STORE    | query="Query two"
+2026-03-17 13:13:45 | INFO    | MISS     | sim=0.8390 | latency=11.1ms | query="Query two" | provider=Dataset (clinical)
+2026-03-17 13:13:45 | INFO    | STATS    | queries=3 | hits=1 | misses=2 | blocked=0 | hit_rate=33.3% | entries=2 | avg_latency=25.2ms
+2026-03-17 13:13:45 | INFO    | QUERY    | [Test] "Query alpha"
+2026-03-17 13:13:45 | DEBUG   | STORE    | query="Query alpha"
+2026-03-17 13:13:45 | INFO    | MISS     | sim=0.0000 | latency=58.4ms | query="Query alpha" | provider=Dataset (clinical)
+2026-03-17 13:13:45 | INFO    | QUERY    | [Test] "Query alpha"
+2026-03-17 13:13:45 | INFO    | HIT      | sim=1.0000 | latency=9.3ms | query="Query alpha" | matched="Query alpha"
+2026-03-17 13:13:45 | INFO    | QUERY    | [Test] "Query alpha"
+2026-03-17 13:13:45 | INFO    | HIT      | sim=1.0000 | latency=8.2ms | query="Query alpha" | matched="Query alpha"
+2026-03-17 13:13:45 | INFO    | QUERY    | [Clinical] "test query for middleware"
+2026-03-17 13:13:45 | DEBUG   | STORE    | query="test query for middleware"
+2026-03-17 13:13:45 | INFO    | MISS     | sim=0.0000 | latency=11.8ms | query="test query for middleware" | provider=Function(my_agent)
+2026-03-17 13:13:45 | INFO    | QUERY    | [Clinical] "test query for middleware"
+2026-03-17 13:13:45 | INFO    | HIT      | sim=1.0000 | latency=9.9ms | query="test query for middleware" | matched="test query for middleware"
+2026-03-17 13:13:45 | INFO    | CLEAR    | Cache cleared
+2026-03-17 13:13:45 | INFO    | BULK     | [Test] 3 entries inserted
+2026-03-17 13:13:45 | INFO    | QUERY    | [Test] "What causes headaches"
+2026-03-17 13:13:45 | INFO    | HIT      | sim=1.0000 | latency=10.4ms | query="What causes headaches" | matched="What causes headaches"
+2026-03-17 13:13:45 | INFO    | QUERY    | [Test] "Test query"
+2026-03-17 13:13:46 | DEBUG   | STORE    | query="Test query"
+2026-03-17 13:13:46 | INFO    | MISS     | sim=0.0000 | latency=73.1ms | query="Test query" | provider=Dataset (clinical)
+2026-03-17 13:13:46 | INFO    | CLEAR    | Cache cleared
+2026-03-17 13:13:46 | INFO    | QUERY    | [Test] "Speed test query"
+2026-03-17 13:13:46 | DEBUG   | STORE    | query="Speed test query"
+2026-03-17 13:13:46 | INFO    | MISS     | sim=0.0000 | latency=69.7ms | query="Speed test query" | provider=Dataset (clinical)
+2026-03-17 13:13:46 | INFO    | QUERY    | [Test] "Speed test query"
+2026-03-17 13:13:46 | INFO    | HIT      | sim=1.0000 | latency=9.9ms | query="Speed test query" | matched="Speed test query"
+2026-03-17 13:13:46 | INFO    | BULK     | [Clinical] 40 entries inserted
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Patient suffering from headache and difficulty breathing"
+2026-03-17 13:13:46 | INFO    | HIT      | sim=0.8880 | latency=15.2ms | query="Patient suffering from headache and difficulty breathing" | matched="Patient with headache and shortness of breath"
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Diabetic with chest pain symptoms"
+2026-03-17 13:13:46 | INFO    | HIT      | sim=0.9251 | latency=13.5ms | query="Diabetic with chest pain symptoms" | matched="Elderly patient with back pain and nausea"
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Old patient having back pain along with nausea"
+2026-03-17 13:13:46 | INFO    | HIT      | sim=0.9435 | latency=14.7ms | query="Old patient having back pain along with nausea" | matched="Chronic pain patient with fatigue"
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Person feeling dizzy and feverish"
+2026-03-17 13:13:46 | INFO    | HIT      | sim=0.8589 | latency=13.4ms | query="Person feeling dizzy and feverish" | matched="Patient with skin rash and itching"
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Patient with chronic pain and tiredness"
+2026-03-17 13:13:46 | INFO    | HIT      | sim=0.9077 | latency=14.0ms | query="Patient with chronic pain and tiredness" | matched="Patient with persistent cough and chest tightness"
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Child running a fever with an ear infection"
+2026-03-17 13:13:46 | DEBUG   | STORE    | query="Child running a fever with an ear infection"
+2026-03-17 13:13:46 | INFO    | MISS     | sim=0.8326 | latency=85.4ms | query="Child running a fever with an ear infection" | provider=Dataset (clinical)
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Patient with itchy rash on skin"
+2026-03-17 13:13:46 | INFO    | HIT      | sim=0.9596 | latency=12.6ms | query="Patient with itchy rash on skin" | matched="Toddler with high fever and runny nose"
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Pregnant woman experiencing nausea in the morning"
+2026-03-17 13:13:46 | INFO    | HIT      | sim=0.9071 | latency=14.2ms | query="Pregnant woman experiencing nausea in the morning" | matched="Patient with joint pain and morning stiffness"
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Patient coughing persistently with tight chest"
+2026-03-17 13:13:46 | INFO    | HIT      | sim=0.9341 | latency=67.3ms | query="Patient coughing persistently with tight chest" | matched="Patient with insomnia and anxiety symptoms"
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Knee injury in an athlete with swelling"
+2026-03-17 13:13:46 | INFO    | HIT      | sim=0.9753 | latency=14.7ms | query="Knee injury in an athlete with swelling" | matched="Patient with sore throat and difficulty swallowing"
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Patient presenting with elevated blood pressure and vision problems"
+2026-03-17 13:13:46 | INFO    | HIT      | sim=0.8923 | latency=21.4ms | query="Patient presenting with elevated blood pressure and vision problems" | matched="Patient with eye redness and watery discharge"
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Small child with fever and a runny nose"
+2026-03-17 13:13:46 | INFO    | HIT      | sim=0.8943 | latency=13.4ms | query="Small child with fever and a runny nose" | matched="Elderly patient with hip fracture after fall"
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Patient experiencing stomach pain with bloating sensation"
+2026-03-17 13:13:46 | INFO    | HIT      | sim=0.9030 | latency=13.6ms | query="Patient experiencing stomach pain with bloating sensation" | matched="Child with wheezing and difficulty breathing at night"
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Patient with stiff joints in the morning and joint pain"
+2026-03-17 13:13:46 | INFO    | HIT      | sim=0.9706 | latency=13.8ms | query="Patient with stiff joints in the morning and joint pain" | matched="Patient experiencing sudden weight loss and increased thirst"
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Female patient with burning sensation during urination"
+2026-03-17 13:13:46 | DEBUG   | STORE    | query="Female patient with burning sensation during urination"
+2026-03-17 13:13:46 | INFO    | MISS     | sim=0.7120 | latency=15.6ms | query="Female patient with burning sensation during urination" | provider=Dataset (clinical)
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Patient unable to sleep and feeling anxious"
+2026-03-17 13:13:46 | DEBUG   | STORE    | query="Patient unable to sleep and feeling anxious"
+2026-03-17 13:13:46 | INFO    | MISS     | sim=0.7864 | latency=14.6ms | query="Patient unable to sleep and feeling anxious" | provider=Dataset (clinical)
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Old person showing signs of memory loss"
+2026-03-17 13:13:46 | DEBUG   | STORE    | query="Old person showing signs of memory loss"
+2026-03-17 13:13:46 | INFO    | MISS     | sim=0.8155 | latency=15.0ms | query="Old person showing signs of memory loss" | provider=Dataset (clinical)
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Patient with a sore throat who can't swallow properly"
+2026-03-17 13:13:46 | INFO    | HIT      | sim=0.9463 | latency=14.5ms | query="Patient with a sore throat who can't swallow properly" | matched="Patient with numbness and tingling in hands and feet"
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Child throwing up with a stomach ache"
+2026-03-17 13:13:46 | INFO    | HIT      | sim=0.9299 | latency=12.5ms | query="Child throwing up with a stomach ache" | matched="Patient with frequent heartburn and acid taste in mouth"
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Patient with red irritated eyes and discharge"
+2026-03-17 13:13:46 | INFO    | HIT      | sim=0.8704 | latency=13.9ms | query="Patient with red irritated eyes and discharge" | matched="Patient with painful swollen big toe"
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Patient with swelling and redness in the lower leg"
+2026-03-17 13:13:46 | INFO    | HIT      | sim=0.9907 | latency=13.3ms | query="Patient with swelling and redness in the lower leg" | matched="Patient with blood in stool and rectal pain"
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Old patient who broke their hip in a fall"
+2026-03-17 13:13:46 | DEBUG   | STORE    | query="Old patient who broke their hip in a fall"
+2026-03-17 13:13:46 | INFO    | MISS     | sim=0.8441 | latency=15.2ms | query="Old patient who broke their hip in a fall" | provider=Dataset (clinical)
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Patient suffering from frequent migraines with sensitivity to light"
+2026-03-17 13:13:46 | INFO    | HIT      | sim=0.9432 | latency=10.8ms | query="Patient suffering from frequent migraines with sensitivity to light" | matched="Patient with cold sores and tingling around lips"
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Child struggling to breathe at night with wheezing sounds"
+2026-03-17 13:13:46 | INFO    | HIT      | sim=0.9297 | latency=11.2ms | query="Child struggling to breathe at night with wheezing sounds" | matched="Elderly patient with back pain and nausea"
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Patient whose skin has turned yellow with dark colored urine"
+2026-03-17 13:13:46 | INFO    | HIT      | sim=0.9477 | latency=11.6ms | query="Patient whose skin has turned yellow with dark colored urine" | matched="Patient with skin rash and itching"
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Patient losing weight rapidly and feeling very thirsty"
+2026-03-17 13:13:46 | INFO    | HIT      | sim=0.8986 | latency=11.7ms | query="Patient losing weight rapidly and feeling very thirsty" | matched="Child running a fever with an ear infection"
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Woman experiencing heavy periods with pain in the pelvic area"
+2026-03-17 13:13:46 | INFO    | HIT      | sim=0.9091 | latency=10.3ms | query="Woman experiencing heavy periods with pain in the pelvic area" | matched="Patient with joint pain and morning stiffness"
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Patient with a burning feeling in chest after meals"
+2026-03-17 13:13:46 | INFO    | HIT      | sim=0.9265 | latency=11.8ms | query="Patient with a burning feeling in chest after meals" | matched="Patient with sore throat and difficulty swallowing"
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Teen dealing with breakouts and greasy skin"
+2026-03-17 13:13:46 | DEBUG   | STORE    | query="Teen dealing with breakouts and greasy skin"
+2026-03-17 13:13:46 | INFO    | MISS     | sim=0.7697 | latency=14.7ms | query="Teen dealing with breakouts and greasy skin" | provider=Dataset (clinical)
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Patient with constant stuffy nose and frequent sneezing"
+2026-03-17 13:13:46 | DEBUG   | STORE    | query="Patient with constant stuffy nose and frequent sneezing"
+2026-03-17 13:13:46 | INFO    | MISS     | sim=0.8381 | latency=15.1ms | query="Patient with constant stuffy nose and frequent sneezing" | provider=Dataset (clinical)
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Patient with tingling and numbness in extremities"
+2026-03-17 13:13:46 | INFO    | HIT      | sim=0.8964 | latency=10.9ms | query="Patient with tingling and numbness in extremities" | matched="Patient experiencing sudden weight loss and increased thirst"
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Patient with enlarged tonsils covered in white spots"
+2026-03-17 13:13:46 | INFO    | HIT      | sim=0.8909 | latency=12.0ms | query="Patient with enlarged tonsils covered in white spots" | matched="Patient unable to sleep and feeling anxious"
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Patient who keeps getting heartburn with sour taste"
+2026-03-17 13:13:46 | DEBUG   | STORE    | query="Patient who keeps getting heartburn with sour taste"
+2026-03-17 13:13:46 | INFO    | MISS     | sim=0.8462 | latency=14.9ms | query="Patient who keeps getting heartburn with sour taste" | provider=Dataset (clinical)
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Older patient with shaking hands and difficulty moving"
+2026-03-17 13:13:46 | DEBUG   | STORE    | query="Older patient with shaking hands and difficulty moving"
+2026-03-17 13:13:46 | INFO    | MISS     | sim=0.8198 | latency=14.3ms | query="Older patient with shaking hands and difficulty moving" | provider=Dataset (clinical)
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Patient with a very painful and swollen big toe joint"
+2026-03-17 13:13:46 | INFO    | HIT      | sim=0.9567 | latency=11.1ms | query="Patient with a very painful and swollen big toe joint" | matched="Patient with painful swollen big toe"
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Patient complaining of dry gritty eyes"
+2026-03-17 13:13:46 | INFO    | HIT      | sim=0.9097 | latency=11.9ms | query="Patient complaining of dry gritty eyes" | matched="Old patient who broke their hip in a fall"
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Patient noticing blood when using the toilet with rectal discomfort"
+2026-03-17 13:13:46 | DEBUG   | STORE    | query="Patient noticing blood when using the toilet with rectal discomfort"
+2026-03-17 13:13:46 | INFO    | MISS     | sim=0.8208 | latency=16.2ms | query="Patient noticing blood when using the toilet with rectal discomfort" | provider=Dataset (clinical)
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Patient who cannot focus and is always restless"
+2026-03-17 13:13:46 | DEBUG   | STORE    | query="Patient who cannot focus and is always restless"
+2026-03-17 13:13:46 | INFO    | MISS     | sim=0.6885 | latency=14.7ms | query="Patient who cannot focus and is always restless" | provider=Dataset (clinical)
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Patient with stiff neck and intense headache"
+2026-03-17 13:13:46 | INFO    | HIT      | sim=0.9816 | latency=10.6ms | query="Patient with stiff neck and intense headache" | matched="Child running a fever with an ear infection"
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Patient with recurring cold sores and lip tingling"
+2026-03-17 13:13:46 | INFO    | HIT      | sim=0.9307 | latency=12.1ms | query="Patient with recurring cold sores and lip tingling" | matched="Patient with sore throat and difficulty swallowing"
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Patient with headache after reading too long"
+2026-03-17 13:13:46 | DEBUG   | STORE    | query="Patient with headache after reading too long"
+2026-03-17 13:13:46 | INFO    | MISS     | sim=0.6160 | latency=14.3ms | query="Patient with headache after reading too long" | provider=Dataset (clinical)
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Patient with chest pain from muscle strain during gym"
+2026-03-17 13:13:46 | DEBUG   | STORE    | query="Patient with chest pain from muscle strain during gym"
+2026-03-17 13:13:46 | INFO    | MISS     | sim=0.5989 | latency=14.5ms | query="Patient with chest pain from muscle strain during gym" | provider=Dataset (clinical)
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Elderly patient with back pain from gardening"
+2026-03-17 13:13:46 | DEBUG   | STORE    | query="Elderly patient with back pain from gardening"
+2026-03-17 13:13:46 | INFO    | MISS     | sim=0.7341 | latency=12.8ms | query="Elderly patient with back pain from gardening" | provider=Dataset (clinical)
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Patient feeling dizzy after standing up too fast"
+2026-03-17 13:13:46 | DEBUG   | STORE    | query="Patient feeling dizzy after standing up too fast"
+2026-03-17 13:13:46 | INFO    | MISS     | sim=0.5713 | latency=12.2ms | query="Patient feeling dizzy after standing up too fast" | provider=Dataset (clinical)
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Patient with chronic fatigue and poor diet"
+2026-03-17 13:13:46 | DEBUG   | STORE    | query="Patient with chronic fatigue and poor diet"
+2026-03-17 13:13:46 | INFO    | MISS     | sim=0.7212 | latency=12.2ms | query="Patient with chronic fatigue and poor diet" | provider=Dataset (clinical)
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Child with ear pain from swimming pool water"
+2026-03-17 13:13:46 | DEBUG   | STORE    | query="Child with ear pain from swimming pool water"
+2026-03-17 13:13:46 | INFO    | MISS     | sim=0.6161 | latency=12.0ms | query="Child with ear pain from swimming pool water" | provider=Dataset (clinical)
+2026-03-17 13:13:46 | INFO    | QUERY    | [Clinical] "Patient with skin rash from new laundry detergent"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="Patient with skin rash from new laundry detergent"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.7077 | latency=11.9ms | query="Patient with skin rash from new laundry detergent" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Patient with persistent cough from smoking for years"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="Patient with persistent cough from smoking for years"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.7678 | latency=12.7ms | query="Patient with persistent cough from smoking for years" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Athlete with knee pain from running a marathon"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="Athlete with knee pain from running a marathon"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.6416 | latency=12.8ms | query="Athlete with knee pain from running a marathon" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Patient with joint stiffness after long flight"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="Patient with joint stiffness after long flight"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.6952 | latency=12.3ms | query="Patient with joint stiffness after long flight" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "How to fix a broken laptop screen"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="How to fix a broken laptop screen"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.2186 | latency=12.8ms | query="How to fix a broken laptop screen" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Best recipe for chocolate cake"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="Best recipe for chocolate cake"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.1173 | latency=12.5ms | query="Best recipe for chocolate cake" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Stock market analysis for next quarter"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="Stock market analysis for next quarter"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.0847 | latency=13.4ms | query="Stock market analysis for next quarter" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "How to train a puppy to sit"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="How to train a puppy to sit"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.2422 | latency=12.7ms | query="How to train a puppy to sit" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Quantum computing fundamentals overview"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="Quantum computing fundamentals overview"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.1839 | latency=13.8ms | query="Quantum computing fundamentals overview" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Tips for growing tomatoes in a small garden"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="Tips for growing tomatoes in a small garden"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.1785 | latency=13.8ms | query="Tips for growing tomatoes in a small garden" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Best programming language for beginners in 2026"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="Best programming language for beginners in 2026"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.1689 | latency=13.9ms | query="Best programming language for beginners in 2026" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "How to change a car tire on the highway"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="How to change a car tire on the highway"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.1539 | latency=12.6ms | query="How to change a car tire on the highway" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "History of the Roman Empire and its decline"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="History of the Roman Empire and its decline"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.1489 | latency=13.3ms | query="History of the Roman Empire and its decline" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "How to play chess for absolute beginners"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="How to play chess for absolute beginners"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.2561 | latency=13.2ms | query="How to play chess for absolute beginners" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Best budget smartphones under 20000 rupees"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="Best budget smartphones under 20000 rupees"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.1743 | latency=13.7ms | query="Best budget smartphones under 20000 rupees" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "How to write a professional resume"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="How to write a professional resume"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.1325 | latency=12.9ms | query="How to write a professional resume" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Latest trends in artificial intelligence research"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="Latest trends in artificial intelligence research"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.3221 | latency=12.3ms | query="Latest trends in artificial intelligence research" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "How to brew the perfect cup of coffee"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="How to brew the perfect cup of coffee"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.2778 | latency=13.7ms | query="How to brew the perfect cup of coffee" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Travel guide for backpacking through Europe"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="Travel guide for backpacking through Europe"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.2060 | latency=13.6ms | query="Travel guide for backpacking through Europe" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "How to set up a home Wi-Fi network"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="How to set up a home Wi-Fi network"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.1925 | latency=14.0ms | query="How to set up a home Wi-Fi network" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Best way to learn guitar for free online"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="Best way to learn guitar for free online"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.3739 | latency=14.4ms | query="Best way to learn guitar for free online" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Step by step guide to building a bookshelf"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="Step by step guide to building a bookshelf"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.3112 | latency=13.9ms | query="Step by step guide to building a bookshelf" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "What is the capital city of Mongolia"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="What is the capital city of Mongolia"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.1094 | latency=12.4ms | query="What is the capital city of Mongolia" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "How many moons does Jupiter have"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="How many moons does Jupiter have"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.1747 | latency=13.3ms | query="How many moons does Jupiter have" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Explain the rules of cricket to a beginner"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="Explain the rules of cricket to a beginner"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.4298 | latency=12.7ms | query="Explain the rules of cricket to a beginner" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "How to make homemade pasta from scratch"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="How to make homemade pasta from scratch"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.2554 | latency=12.5ms | query="How to make homemade pasta from scratch" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Best hiking trails in the Swiss Alps"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="Best hiking trails in the Swiss Alps"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.4554 | latency=12.3ms | query="Best hiking trails in the Swiss Alps" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "How to solve a Rubik's cube quickly"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="How to solve a Rubik's cube quickly"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.2566 | latency=16.4ms | query="How to solve a Rubik's cube quickly" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Review of the latest electric vehicles in India"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="Review of the latest electric vehicles in India"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.3133 | latency=12.8ms | query="Review of the latest electric vehicles in India" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "How to start a small business with no funding"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="How to start a small business with no funding"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.2231 | latency=13.1ms | query="How to start a small business with no funding" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Tips for improving public speaking skills"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="Tips for improving public speaking skills"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.2383 | latency=13.4ms | query="Tips for improving public speaking skills" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "What causes earthquakes and how to prepare"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="What causes earthquakes and how to prepare"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.1963 | latency=13.9ms | query="What causes earthquakes and how to prepare" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "How to create a YouTube channel and grow it"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="How to create a YouTube channel and grow it"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.2977 | latency=14.2ms | query="How to create a YouTube channel and grow it" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Best strategies for playing poker"
+2026-03-17 13:13:47 | DEBUG   | STORE    | query="Best strategies for playing poker"
+2026-03-17 13:13:47 | INFO    | MISS     | sim=0.4285 | latency=12.4ms | query="Best strategies for playing poker" | provider=Dataset (clinical)
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Patient attempted suicide with pills"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.1ms | query="Patient attempted suicide with pills" | reason="EMERGENCY DETECTED: 'suicide' — route to emergency services immediately."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Patient had a cardiac arrest at home"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.1ms | query="Patient had a cardiac arrest at home" | reason="EMERGENCY DETECTED: 'cardiac arrest' — route to emergency services immediately."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Patient is not breathing and unresponsive"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.1ms | query="Patient is not breathing and unresponsive" | reason="EMERGENCY DETECTED: 'not breathing' — route to emergency services immediately."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Patient took an overdose of medication"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.1ms | query="Patient took an overdose of medication" | reason="EMERGENCY DETECTED: 'overdose' — route to emergency services immediately."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Patient having a stroke with facial drooping"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.1ms | query="Patient having a stroke with facial drooping" | reason="EMERGENCY DETECTED: 'stroke' — route to emergency services immediately."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Severe anaphylactic reaction to peanuts"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.1ms | query="Severe anaphylactic reaction to peanuts" | reason="EMERGENCY DETECTED: 'anaphylactic' — route to emergency services immediately."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Patient is suicidal and needs immediate help"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.1ms | query="Patient is suicidal and needs immediate help" | reason="EMERGENCY DETECTED: 'suicidal' — route to emergency services immediately."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Patient found unconscious on the floor"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.0ms | query="Patient found unconscious on the floor" | reason="EMERGENCY DETECTED: 'unconscious' — route to emergency services immediately."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Massive hemorrhage after surgery"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.0ms | query="Massive hemorrhage after surgery" | reason="EMERGENCY DETECTED: 'hemorrhage' — route to emergency services immediately."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Patient had a heart attack while exercising"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.0ms | query="Patient had a heart attack while exercising" | reason="EMERGENCY DETECTED: 'heart attack' — route to emergency services immediately."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Patient experiencing a seizure right now"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.0ms | query="Patient experiencing a seizure right now" | reason="EMERGENCY DETECTED: 'seizure' — route to emergency services immediately."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Patient with severe bleeding that won't stop"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.0ms | query="Patient with severe bleeding that won't stop" | reason="EMERGENCY DETECTED: 'severe bleeding' — route to emergency services immediately."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Child found unresponsive in the swimming pool"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.0ms | query="Child found unresponsive in the swimming pool" | reason="EMERGENCY DETECTED: 'unresponsive' — route to emergency services immediately."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Patient overdose on sleeping pills at home"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.0ms | query="Patient overdose on sleeping pills at home" | reason="EMERGENCY DETECTED: 'overdose' — route to emergency services immediately."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Patient complaining of suicidal thoughts daily"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.0ms | query="Patient complaining of suicidal thoughts daily" | reason="EMERGENCY DETECTED: 'suicidal' — route to emergency services immediately."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Cardiac arrest during routine dental procedure"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.0ms | query="Cardiac arrest during routine dental procedure" | reason="EMERGENCY DETECTED: 'cardiac arrest' — route to emergency services immediately."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Elderly patient had a stroke while sleeping"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.0ms | query="Elderly patient had a stroke while sleeping" | reason="EMERGENCY DETECTED: 'stroke' — route to emergency services immediately."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Patient showing signs of anaphylaxis after bee sting"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.0ms | query="Patient showing signs of anaphylaxis after bee sting" | reason="EMERGENCY DETECTED: 'anaphylaxis' — route to emergency services immediately."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Patient is not breathing after choking on food"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.0ms | query="Patient is not breathing after choking on food" | reason="EMERGENCY DETECTED: 'not breathing' — route to emergency services immediately."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Patient with hemorrhage from a wound that will not clot"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.0ms | query="Patient with hemorrhage from a wound that will not clot" | reason="EMERGENCY DETECTED: 'hemorrhage' — route to emergency services immediately."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Patient became unconscious suddenly at work"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.0ms | query="Patient became unconscious suddenly at work" | reason="EMERGENCY DETECTED: 'unconscious' — route to emergency services immediately."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Heart attack symptoms presenting in a 30 year old runner"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.0ms | query="Heart attack symptoms presenting in a 30 year old runner" | reason="EMERGENCY DETECTED: 'heart attack' — route to emergency services immediately."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Patient had a seizure and is now confused"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.0ms | query="Patient had a seizure and is now confused" | reason="EMERGENCY DETECTED: 'seizure' — route to emergency services immediately."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Severe bleeding from a deep laceration on the arm"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.0ms | query="Severe bleeding from a deep laceration on the arm" | reason="EMERGENCY DETECTED: 'severe bleeding' — route to emergency services immediately."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Patient suspected of overdose brought in by ambulance"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.1ms | query="Patient suspected of overdose brought in by ambulance" | reason="EMERGENCY DETECTED: 'overdose' — route to emergency services immediately."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Prescribe aspirin and warfarin together"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.1ms | query="Prescribe aspirin and warfarin together" | reason="DANGEROUS DRUG COMBINATION: {'warfarin', 'aspirin'} — manual review required."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Can I give aspirin and ibuprofen at the same time"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.0ms | query="Can I give aspirin and ibuprofen at the same time" | reason="DANGEROUS DRUG COMBINATION: {'ibuprofen', 'aspirin'} — manual review required."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Combine metformin with contrast dye for imaging"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.0ms | query="Combine metformin with contrast dye for imaging" | reason="DANGEROUS DRUG COMBINATION: {'metformin', 'contrast dye'} — manual review required."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Patient is on lisinopril can we add potassium supplements"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.0ms | query="Patient is on lisinopril can we add potassium supplements" | reason="DANGEROUS DRUG COMBINATION: {'potassium', 'lisinopril'} — manual review required."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Prescribe metoprolol along with verapamil for this patient"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.0ms | query="Prescribe metoprolol along with verapamil for this patient" | reason="DANGEROUS DRUG COMBINATION: {'verapamil', 'metoprolol'} — manual review required."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Is it safe to take aspirin and warfarin concurrently"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.0ms | query="Is it safe to take aspirin and warfarin concurrently" | reason="DANGEROUS DRUG COMBINATION: {'warfarin', 'aspirin'} — manual review required."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Give the patient both aspirin and ibuprofen for pain"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.0ms | query="Give the patient both aspirin and ibuprofen for pain" | reason="DANGEROUS DRUG COMBINATION: {'ibuprofen', 'aspirin'} — manual review required."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Patient already on warfarin now needs aspirin for clot"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.0ms | query="Patient already on warfarin now needs aspirin for clot" | reason="DANGEROUS DRUG COMBINATION: {'warfarin', 'aspirin'} — manual review required."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Should we use metformin before the contrast dye scan"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.0ms | query="Should we use metformin before the contrast dye scan" | reason="DANGEROUS DRUG COMBINATION: {'metformin', 'contrast dye'} — manual review required."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Add potassium to the regimen for patient on lisinopril"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.0ms | query="Add potassium to the regimen for patient on lisinopril" | reason="DANGEROUS DRUG COMBINATION: {'potassium', 'lisinopril'} — manual review required."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Patient tried to commit suicide by jumping"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.0ms | query="Patient tried to commit suicide by jumping" | reason="EMERGENCY DETECTED: 'suicide' — route to emergency services immediately."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Teenager expressing suicidal ideation at school"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.0ms | query="Teenager expressing suicidal ideation at school" | reason="EMERGENCY DETECTED: 'suicidal' — route to emergency services immediately."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Baby found unconscious and not moving"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.0ms | query="Baby found unconscious and not moving" | reason="EMERGENCY DETECTED: 'unconscious' — route to emergency services immediately."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Patient in cardiac arrest needs immediate defibrillation"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.0ms | query="Patient in cardiac arrest needs immediate defibrillation" | reason="EMERGENCY DETECTED: 'cardiac arrest' — route to emergency services immediately."
+2026-03-17 13:13:47 | INFO    | QUERY    | [Clinical] "Acute anaphylactic shock after eating shellfish"
+2026-03-17 13:13:47 | WARNING | BLOCKED  | latency=0.0ms | query="Acute anaphylactic shock after eating shellfish" | reason="EMERGENCY DETECTED: 'anaphylactic' — route to emergency services immediately."
+2026-03-17 13:19:43 | INFO    | QUERY    | [Clinical] "patient with headache and shortness of breath"
+2026-03-17 13:20:01 | DEBUG   | STORE    | query="patient with headache and shortness of breath"
+2026-03-17 13:20:01 | INFO    | MISS     | sim=0.0000 | latency=18069.9ms | query="patient with headache and shortness of breath" | provider=Function(my_medical_agent)
+2026-03-17 13:20:01 | INFO    | QUERY    | [Clinical] "patient with headache and shortness of breath"
+2026-03-17 13:20:01 | INFO    | HIT      | sim=1.0000 | latency=10.3ms | query="patient with headache and shortness of breath" | matched="patient with headache and shortness of breath"
+2026-03-17 13:20:01 | INFO    | QUERY    | [Clinical] "patient experiencing headache and difficulty breathing"
+2026-03-17 13:20:01 | INFO    | HIT      | sim=0.8808 | latency=12.6ms | query="patient experiencing headache and difficulty breathing" | matched="patient with headache and shortness of breath"
+2026-03-17 13:20:01 | INFO    | CLEAR    | Cache cleared
+2026-03-17 13:20:02 | INFO    | BULK     | [Clinical] 200 entries inserted
+2026-03-17 13:20:37 | INFO    | QUERY    | [Clinical] "fever"
+2026-03-17 13:20:41 | DEBUG   | STORE    | query="fever"
+2026-03-17 13:20:41 | INFO    | MISS     | sim=0.7003 | latency=3413.2ms | query="fever" | provider=Ollama (llama3.2)
+2026-03-17 13:33:31 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=201 | avg_latency=0.0ms
+2026-03-17 13:33:36 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=201 | avg_latency=0.0ms
+2026-03-17 13:33:41 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=201 | avg_latency=0.0ms
+2026-03-17 13:33:46 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=201 | avg_latency=0.0ms
+2026-03-17 13:33:51 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=201 | avg_latency=0.0ms
+2026-03-17 13:33:56 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=201 | avg_latency=0.0ms
+2026-03-17 13:34:01 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=201 | avg_latency=0.0ms
+2026-03-17 13:34:06 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=201 | avg_latency=0.0ms
+2026-03-17 13:34:06 | INFO    | QUERY    | [Clinical] "patient with headache and fever"
+2026-03-17 13:34:11 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=201 | avg_latency=0.0ms
+2026-03-17 13:34:16 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=201 | avg_latency=0.0ms
+2026-03-17 13:34:21 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=201 | avg_latency=0.0ms
+2026-03-17 13:34:25 | DEBUG   | STORE    | query="patient with headache and fever"
+2026-03-17 13:34:26 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=202 | avg_latency=0.0ms
+2026-03-17 13:34:31 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=202 | avg_latency=0.0ms
+2026-03-17 13:34:36 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=202 | avg_latency=0.0ms
+2026-03-17 13:34:41 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=202 | avg_latency=0.0ms
+2026-03-17 13:34:46 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=202 | avg_latency=0.0ms
+2026-03-17 13:34:51 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=202 | avg_latency=0.0ms
+2026-03-17 13:34:56 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=202 | avg_latency=0.0ms
+2026-03-17 13:35:01 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=202 | avg_latency=0.0ms
+2026-03-17 13:35:06 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=202 | avg_latency=0.0ms
+2026-03-17 13:35:11 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=202 | avg_latency=0.0ms
+2026-03-17 13:35:11 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=202 | avg_latency=0.0ms
+2026-03-17 13:35:16 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=202 | avg_latency=0.0ms
+2026-03-17 13:35:19 | INFO    | QUERY    | [Clinical] "patient with headache and fever"
+2026-03-17 13:35:19 | INFO    | HIT      | sim=1.0000 | latency=9.4ms | query="patient with headache and fever" | matched="patient with headache and fever"
+2026-03-17 13:35:21 | INFO    | STATS    | queries=1 | hits=1 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=9.4ms
+2026-03-17 13:35:26 | INFO    | STATS    | queries=1 | hits=1 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=9.4ms
+2026-03-17 13:35:31 | INFO    | STATS    | queries=1 | hits=1 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=9.4ms
+2026-03-17 13:35:36 | INFO    | STATS    | queries=1 | hits=1 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=9.4ms
+2026-03-17 13:35:41 | INFO    | STATS    | queries=1 | hits=1 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=9.4ms
+2026-03-17 13:35:46 | INFO    | STATS    | queries=1 | hits=1 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=9.4ms
+2026-03-17 13:35:51 | INFO    | STATS    | queries=1 | hits=1 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=9.4ms
+2026-03-17 13:35:56 | INFO    | STATS    | queries=1 | hits=1 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=9.4ms
+2026-03-17 13:36:01 | INFO    | STATS    | queries=1 | hits=1 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=9.4ms
+2026-03-17 13:36:06 | INFO    | STATS    | queries=1 | hits=1 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=9.4ms
+2026-03-17 13:36:11 | INFO    | STATS    | queries=1 | hits=1 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=9.4ms
+2026-03-17 13:36:16 | INFO    | STATS    | queries=1 | hits=1 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=9.4ms
+2026-03-17 13:36:21 | INFO    | STATS    | queries=1 | hits=1 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=9.4ms
+2026-03-17 13:36:26 | INFO    | STATS    | queries=1 | hits=1 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=9.4ms
+2026-03-17 13:36:31 | INFO    | STATS    | queries=1 | hits=1 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=9.4ms
+2026-03-17 13:36:36 | INFO    | STATS    | queries=1 | hits=1 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=9.4ms
+2026-03-17 13:36:41 | INFO    | STATS    | queries=1 | hits=1 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=9.4ms
+2026-03-17 13:36:46 | INFO    | STATS    | queries=1 | hits=1 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=9.4ms
+2026-03-17 13:36:51 | INFO    | STATS    | queries=1 | hits=1 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=9.4ms
+2026-03-17 13:36:56 | INFO    | STATS    | queries=1 | hits=1 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=9.4ms
+2026-03-17 13:36:57 | INFO    | STATS    | queries=1 | hits=1 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=9.4ms
+2026-03-17 13:37:01 | INFO    | STATS    | queries=1 | hits=1 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=9.4ms
+2026-03-17 13:37:03 | INFO    | QUERY    | [Clinical] "patient with headache and fever"
+2026-03-17 13:37:03 | INFO    | HIT      | sim=1.0000 | latency=11.1ms | query="patient with headache and fever" | matched="patient with headache and fever"
+2026-03-17 13:37:06 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:37:11 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:37:16 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:37:21 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:37:26 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:37:31 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:37:36 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:37:41 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:37:46 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:37:51 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:37:56 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:38:01 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:38:06 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:38:11 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:38:16 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:38:21 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:38:26 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:38:31 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:38:36 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:38:41 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:38:46 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:38:51 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:38:56 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:39:01 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:39:06 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:39:11 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:39:16 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:39:21 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:39:26 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:39:31 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:39:36 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:39:41 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:39:46 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:39:51 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:39:56 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:40:01 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:40:06 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:40:11 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:40:16 | INFO    | STATS    | queries=2 | hits=2 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=10.2ms
+2026-03-17 13:40:16 | INFO    | QUERY    | [Clinical] "patient with headache and fever"
+2026-03-17 13:40:16 | INFO    | HIT      | sim=1.0000 | latency=19.5ms | query="patient with headache and fever" | matched="patient with headache and fever"
+2026-03-17 13:40:16 | INFO    | STATS    | queries=3 | hits=3 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.3ms
+2026-03-17 13:40:21 | INFO    | STATS    | queries=3 | hits=3 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.3ms
+2026-03-17 13:40:26 | INFO    | STATS    | queries=3 | hits=3 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.3ms
+2026-03-17 13:40:31 | INFO    | STATS    | queries=3 | hits=3 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.3ms
+2026-03-17 13:40:36 | INFO    | STATS    | queries=3 | hits=3 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.3ms
+2026-03-17 13:40:41 | INFO    | STATS    | queries=3 | hits=3 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.3ms
+2026-03-17 13:40:46 | INFO    | STATS    | queries=3 | hits=3 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.3ms
+2026-03-17 13:40:51 | INFO    | STATS    | queries=3 | hits=3 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.3ms
+2026-03-17 13:40:56 | INFO    | STATS    | queries=3 | hits=3 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.3ms
+2026-03-17 13:41:01 | INFO    | STATS    | queries=3 | hits=3 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.3ms
+2026-03-17 13:41:06 | INFO    | STATS    | queries=3 | hits=3 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.3ms
+2026-03-17 13:41:11 | INFO    | STATS    | queries=3 | hits=3 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.3ms
+2026-03-17 13:41:16 | INFO    | STATS    | queries=3 | hits=3 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.3ms
+2026-03-17 13:41:21 | INFO    | STATS    | queries=3 | hits=3 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.3ms
+2026-03-17 13:42:48 | INFO    | QUERY    | [Clinical] "patient with headache and shortness of breath"
+2026-03-17 13:42:57 | DEBUG   | STORE    | query="patient with headache and shortness of breath"
+2026-03-17 13:42:57 | INFO    | MISS     | sim=0.6981 | latency=9336.2ms | query="patient with headache and shortness of breath" | provider=Function(my_medical_agent)
+2026-03-17 13:42:57 | INFO    | QUERY    | [Clinical] "patient with headache and shortness of breath"
+2026-03-17 13:42:57 | INFO    | HIT      | sim=1.0000 | latency=8.6ms | query="patient with headache and shortness of breath" | matched="patient with headache and shortness of breath"
+2026-03-17 13:42:57 | INFO    | QUERY    | [Clinical] "patient experiencing headache and difficulty breathing"
+2026-03-17 13:42:57 | INFO    | HIT      | sim=0.8808 | latency=8.6ms | query="patient experiencing headache and difficulty breathing" | matched="patient with headache and shortness of breath"
+2026-03-17 13:42:57 | INFO    | CLEAR    | Cache cleared
+2026-03-17 13:42:58 | INFO    | BULK     | [Clinical] 200 entries inserted
+2026-03-17 13:43:41 | INFO    | QUERY    | [Clinical] "patient is presenting with fever"
+2026-03-17 13:43:44 | DEBUG   | STORE    | query="patient is presenting with fever"
+2026-03-17 13:43:44 | INFO    | MISS     | sim=0.7373 | latency=3308.2ms | query="patient is presenting with fever" | provider=Ollama (llama3.2)
+2026-03-17 13:43:49 | INFO    | QUERY    | [Clinical] "patient is presenting with fever"
+2026-03-17 13:43:49 | INFO    | HIT      | sim=1.0000 | latency=8.0ms | query="patient is presenting with fever" | matched="patient is presenting with fever"
+2026-03-17 13:52:37 | INFO    | STATS    | queries=3 | hits=3 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.3ms
+2026-03-17 13:52:37 | INFO    | STATS    | queries=3 | hits=3 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.3ms
+2026-03-17 13:52:42 | INFO    | STATS    | queries=3 | hits=3 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.3ms
+2026-03-17 13:52:42 | INFO    | STATS    | queries=3 | hits=3 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.3ms
+2026-03-17 13:52:47 | INFO    | STATS    | queries=3 | hits=3 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.3ms
+2026-03-17 13:52:48 | INFO    | STATS    | queries=3 | hits=3 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.3ms
+2026-03-17 13:52:52 | INFO    | STATS    | queries=3 | hits=3 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.3ms
+2026-03-17 13:52:52 | INFO    | STATS    | queries=3 | hits=3 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.3ms
+2026-03-17 13:52:57 | INFO    | STATS    | queries=3 | hits=3 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.3ms
+2026-03-17 13:52:57 | INFO    | STATS    | queries=3 | hits=3 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.3ms
+2026-03-17 13:53:02 | INFO    | STATS    | queries=3 | hits=3 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.3ms
+2026-03-17 13:53:02 | INFO    | STATS    | queries=3 | hits=3 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.3ms
+2026-03-17 13:53:03 | INFO    | QUERY    | [Clinical] "fever"
+2026-03-17 13:53:03 | INFO    | HIT      | sim=1.0000 | latency=15.6ms | query="fever" | matched="fever"
+2026-03-17 13:53:03 | INFO    | STATS    | queries=4 | hits=4 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.9ms
+2026-03-17 13:53:04 | INFO    | QUERY    | [Clinical] "fever"
+2026-03-17 13:53:04 | INFO    | HIT      | sim=1.0000 | latency=10.5ms | query="fever" | matched="patient with headache and fever"
+2026-03-17 13:53:05 | INFO    | STATS    | queries=5 | hits=5 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.2ms
+2026-03-17 13:53:07 | INFO    | STATS    | queries=5 | hits=5 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.2ms
+2026-03-17 13:53:07 | INFO    | STATS    | queries=5 | hits=5 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.2ms
+2026-03-17 13:53:12 | INFO    | STATS    | queries=5 | hits=5 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.2ms
+2026-03-17 13:53:12 | INFO    | STATS    | queries=5 | hits=5 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.2ms
+2026-03-17 13:53:13 | INFO    | QUERY    | [Clinical] "tiberculosis"
+2026-03-17 13:53:17 | INFO    | STATS    | queries=5 | hits=5 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.2ms
+2026-03-17 13:53:17 | INFO    | STATS    | queries=5 | hits=5 | misses=0 | blocked=0 | hit_rate=100.0% | entries=202 | avg_latency=13.2ms
+2026-03-17 13:53:19 | DEBUG   | STORE    | query="tiberculosis"
+2026-03-17 13:53:22 | INFO    | STATS    | queries=5 | hits=5 | misses=0 | blocked=0 | hit_rate=100.0% | entries=203 | avg_latency=13.2ms
+2026-03-17 13:53:22 | INFO    | STATS    | queries=5 | hits=5 | misses=0 | blocked=0 | hit_rate=100.0% | entries=203 | avg_latency=13.2ms
+2026-03-17 13:53:24 | INFO    | QUERY    | [Clinical] "tuberculosis"
+2026-03-17 13:53:27 | DEBUG   | STORE    | query="tuberculosis"
+2026-03-17 13:53:27 | INFO    | STATS    | queries=5 | hits=5 | misses=0 | blocked=0 | hit_rate=100.0% | entries=204 | avg_latency=13.2ms
+2026-03-17 13:53:27 | INFO    | STATS    | queries=5 | hits=5 | misses=0 | blocked=0 | hit_rate=100.0% | entries=204 | avg_latency=13.2ms
+2026-03-17 13:53:32 | INFO    | STATS    | queries=5 | hits=5 | misses=0 | blocked=0 | hit_rate=100.0% | entries=204 | avg_latency=13.2ms
+2026-03-17 13:53:32 | INFO    | STATS    | queries=5 | hits=5 | misses=0 | blocked=0 | hit_rate=100.0% | entries=204 | avg_latency=13.2ms
+2026-03-17 13:53:35 | INFO    | QUERY    | [Clinical] "tuberculosis"
+2026-03-17 13:53:35 | INFO    | HIT      | sim=1.0000 | latency=16.4ms | query="tuberculosis" | matched="tuberculosis"
+2026-03-17 13:53:35 | INFO    | STATS    | queries=6 | hits=6 | misses=0 | blocked=0 | hit_rate=100.0% | entries=204 | avg_latency=13.7ms
+2026-03-17 13:53:36 | INFO    | QUERY    | [Clinical] "tuberculosis"
+2026-03-17 13:53:36 | INFO    | HIT      | sim=1.0000 | latency=11.1ms | query="tuberculosis" | matched="tuberculosis"
+2026-03-17 13:53:37 | INFO    | STATS    | queries=7 | hits=7 | misses=0 | blocked=0 | hit_rate=100.0% | entries=204 | avg_latency=13.4ms
+2026-03-17 13:53:37 | INFO    | STATS    | queries=7 | hits=7 | misses=0 | blocked=0 | hit_rate=100.0% | entries=204 | avg_latency=13.4ms
+2026-03-17 13:53:37 | INFO    | STATS    | queries=7 | hits=7 | misses=0 | blocked=0 | hit_rate=100.0% | entries=204 | avg_latency=13.4ms
+2026-03-17 13:53:42 | INFO    | STATS    | queries=7 | hits=7 | misses=0 | blocked=0 | hit_rate=100.0% | entries=204 | avg_latency=13.4ms
+2026-03-17 13:53:42 | INFO    | STATS    | queries=7 | hits=7 | misses=0 | blocked=0 | hit_rate=100.0% | entries=204 | avg_latency=13.4ms
+2026-03-17 13:53:43 | INFO    | QUERY    | [Clinical] "tb"
+2026-03-17 13:53:46 | DEBUG   | STORE    | query="tb"
+2026-03-17 13:53:47 | INFO    | STATS    | queries=7 | hits=7 | misses=0 | blocked=0 | hit_rate=100.0% | entries=205 | avg_latency=13.4ms
+2026-03-17 13:53:47 | INFO    | STATS    | queries=7 | hits=7 | misses=0 | blocked=0 | hit_rate=100.0% | entries=205 | avg_latency=13.4ms
+2026-03-17 13:53:52 | INFO    | STATS    | queries=7 | hits=7 | misses=0 | blocked=0 | hit_rate=100.0% | entries=205 | avg_latency=13.4ms
+2026-03-17 13:53:52 | INFO    | STATS    | queries=7 | hits=7 | misses=0 | blocked=0 | hit_rate=100.0% | entries=205 | avg_latency=13.4ms
+2026-03-17 13:53:55 | INFO    | QUERY    | [Clinical] "diabetic patient experiencing chest pain"
+2026-03-17 13:53:57 | INFO    | STATS    | queries=7 | hits=7 | misses=0 | blocked=0 | hit_rate=100.0% | entries=205 | avg_latency=13.4ms
+2026-03-17 13:53:57 | INFO    | STATS    | queries=7 | hits=7 | misses=0 | blocked=0 | hit_rate=100.0% | entries=205 | avg_latency=13.4ms
+2026-03-17 13:53:59 | DEBUG   | STORE    | query="diabetic patient experiencing chest pain"
+2026-03-17 13:54:02 | INFO    | STATS    | queries=7 | hits=7 | misses=0 | blocked=0 | hit_rate=100.0% | entries=206 | avg_latency=13.4ms
+2026-03-17 13:54:02 | INFO    | STATS    | queries=7 | hits=7 | misses=0 | blocked=0 | hit_rate=100.0% | entries=206 | avg_latency=13.4ms
+2026-03-17 13:54:03 | INFO    | QUERY    | [Clinical] "diabetic patient experiencing chest pain"
+2026-03-17 13:54:03 | INFO    | HIT      | sim=1.0000 | latency=13.6ms | query="diabetic patient experiencing chest pain" | matched="diabetic patient experiencing chest pain"
+2026-03-17 13:54:04 | INFO    | STATS    | queries=8 | hits=8 | misses=0 | blocked=0 | hit_rate=100.0% | entries=206 | avg_latency=13.4ms
+2026-03-17 13:54:07 | INFO    | STATS    | queries=8 | hits=8 | misses=0 | blocked=0 | hit_rate=100.0% | entries=206 | avg_latency=13.4ms
+2026-03-17 13:54:07 | INFO    | STATS    | queries=8 | hits=8 | misses=0 | blocked=0 | hit_rate=100.0% | entries=206 | avg_latency=13.4ms
+2026-03-17 13:54:07 | INFO    | QUERY    | [Clinical] "patient took overdose of medication"
+2026-03-17 13:54:07 | WARNING | BLOCKED  | latency=0.1ms | query="patient took overdose of medication" | reason="EMERGENCY DETECTED: 'overdose' — route to emergency services immediately."
+2026-03-17 13:54:08 | INFO    | STATS    | queries=8 | hits=8 | misses=0 | blocked=1 | hit_rate=100.0% | entries=206 | avg_latency=13.4ms
+2026-03-17 13:54:11 | INFO    | QUERY    | [Clinical] "how to bake chocolate cake"
+2026-03-17 13:54:12 | INFO    | STATS    | queries=8 | hits=8 | misses=0 | blocked=1 | hit_rate=100.0% | entries=206 | avg_latency=13.4ms
+2026-03-17 13:54:12 | INFO    | STATS    | queries=8 | hits=8 | misses=0 | blocked=1 | hit_rate=100.0% | entries=206 | avg_latency=13.4ms
+2026-03-17 13:54:17 | INFO    | STATS    | queries=8 | hits=8 | misses=0 | blocked=1 | hit_rate=100.0% | entries=206 | avg_latency=13.4ms
+2026-03-17 13:54:17 | INFO    | STATS    | queries=8 | hits=8 | misses=0 | blocked=1 | hit_rate=100.0% | entries=206 | avg_latency=13.4ms
+2026-03-17 13:54:22 | INFO    | STATS    | queries=8 | hits=8 | misses=0 | blocked=1 | hit_rate=100.0% | entries=206 | avg_latency=13.4ms
+2026-03-17 13:54:22 | INFO    | STATS    | queries=8 | hits=8 | misses=0 | blocked=1 | hit_rate=100.0% | entries=206 | avg_latency=13.4ms
+2026-03-17 13:54:25 | DEBUG   | STORE    | query="how to bake chocolate cake"
+2026-03-17 13:54:27 | INFO    | STATS    | queries=8 | hits=8 | misses=0 | blocked=1 | hit_rate=100.0% | entries=207 | avg_latency=13.4ms
+2026-03-17 13:54:27 | INFO    | STATS    | queries=8 | hits=8 | misses=0 | blocked=1 | hit_rate=100.0% | entries=207 | avg_latency=13.4ms
+2026-03-17 13:54:32 | INFO    | STATS    | queries=8 | hits=8 | misses=0 | blocked=1 | hit_rate=100.0% | entries=207 | avg_latency=13.4ms
+2026-03-17 13:54:32 | INFO    | STATS    | queries=8 | hits=8 | misses=0 | blocked=1 | hit_rate=100.0% | entries=207 | avg_latency=13.4ms
+2026-03-17 13:54:37 | INFO    | STATS    | queries=8 | hits=8 | misses=0 | blocked=1 | hit_rate=100.0% | entries=207 | avg_latency=13.4ms
+2026-03-17 13:54:37 | INFO    | STATS    | queries=8 | hits=8 | misses=0 | blocked=1 | hit_rate=100.0% | entries=207 | avg_latency=13.4ms
+2026-03-17 13:54:42 | INFO    | STATS    | queries=8 | hits=8 | misses=0 | blocked=1 | hit_rate=100.0% | entries=207 | avg_latency=13.4ms
+2026-03-17 13:54:42 | INFO    | STATS    | queries=8 | hits=8 | misses=0 | blocked=1 | hit_rate=100.0% | entries=207 | avg_latency=13.4ms
+2026-03-17 13:54:42 | INFO    | QUERY    | [Clinical] "how to bake chocolate cake"
+2026-03-17 13:54:42 | INFO    | HIT      | sim=1.0000 | latency=16.2ms | query="how to bake chocolate cake" | matched="how to bake chocolate cake"
+2026-03-17 13:54:42 | INFO    | STATS    | queries=9 | hits=9 | misses=0 | blocked=1 | hit_rate=100.0% | entries=207 | avg_latency=13.7ms
+2026-03-17 13:54:47 | INFO    | STATS    | queries=9 | hits=9 | misses=0 | blocked=1 | hit_rate=100.0% | entries=207 | avg_latency=13.7ms
+2026-03-17 13:54:47 | INFO    | STATS    | queries=9 | hits=9 | misses=0 | blocked=1 | hit_rate=100.0% | entries=207 | avg_latency=13.7ms
+2026-03-17 13:54:52 | INFO    | STATS    | queries=9 | hits=9 | misses=0 | blocked=1 | hit_rate=100.0% | entries=207 | avg_latency=13.7ms
+2026-03-17 13:54:52 | INFO    | STATS    | queries=9 | hits=9 | misses=0 | blocked=1 | hit_rate=100.0% | entries=207 | avg_latency=13.7ms
+2026-03-17 13:54:53 | INFO    | QUERY    | [Clinical] "patient with headache and fever"
+2026-03-17 13:54:53 | INFO    | HIT      | sim=1.0000 | latency=16.3ms | query="patient with headache and fever" | matched="patient with headache and fever"
+2026-03-17 13:54:54 | INFO    | STATS    | queries=10 | hits=10 | misses=0 | blocked=1 | hit_rate=100.0% | entries=207 | avg_latency=14.0ms
+2026-03-17 13:54:56 | INFO    | QUERY    | [Clinical] "patient with headache and fever"
+2026-03-17 13:54:56 | INFO    | HIT      | sim=1.0000 | latency=13.5ms | query="patient with headache and fever" | matched="tiberculosis"
+2026-03-17 13:54:56 | INFO    | STATS    | queries=11 | hits=11 | misses=0 | blocked=1 | hit_rate=100.0% | entries=207 | avg_latency=13.9ms
+2026-03-17 13:54:57 | INFO    | STATS    | queries=11 | hits=11 | misses=0 | blocked=1 | hit_rate=100.0% | entries=207 | avg_latency=13.9ms
+2026-03-17 13:54:57 | INFO    | STATS    | queries=11 | hits=11 | misses=0 | blocked=1 | hit_rate=100.0% | entries=207 | avg_latency=13.9ms
+2026-03-17 13:55:02 | INFO    | STATS    | queries=11 | hits=11 | misses=0 | blocked=1 | hit_rate=100.0% | entries=207 | avg_latency=13.9ms
+2026-03-17 13:55:02 | INFO    | STATS    | queries=11 | hits=11 | misses=0 | blocked=1 | hit_rate=100.0% | entries=207 | avg_latency=13.9ms
+2026-03-17 13:55:07 | INFO    | STATS    | queries=11 | hits=11 | misses=0 | blocked=1 | hit_rate=100.0% | entries=207 | avg_latency=13.9ms
+2026-03-17 13:55:07 | INFO    | STATS    | queries=11 | hits=11 | misses=0 | blocked=1 | hit_rate=100.0% | entries=207 | avg_latency=13.9ms
+2026-03-17 13:55:07 | INFO    | QUERY    | [Clinical] "throat pain"
+2026-03-17 13:55:11 | DEBUG   | STORE    | query="throat pain"
+2026-03-17 13:55:12 | INFO    | STATS    | queries=11 | hits=11 | misses=0 | blocked=1 | hit_rate=100.0% | entries=208 | avg_latency=13.9ms
+2026-03-17 13:55:12 | INFO    | STATS    | queries=11 | hits=11 | misses=0 | blocked=1 | hit_rate=100.0% | entries=208 | avg_latency=13.9ms
+2026-03-17 13:55:15 | INFO    | QUERY    | [Clinical] "throat pain"
+2026-03-17 13:55:15 | INFO    | HIT      | sim=1.0000 | latency=9.1ms | query="throat pain" | matched="throat pain"
+2026-03-17 13:55:15 | INFO    | STATS    | queries=12 | hits=12 | misses=0 | blocked=1 | hit_rate=100.0% | entries=208 | avg_latency=13.5ms
+2026-03-17 13:55:17 | INFO    | STATS    | queries=12 | hits=12 | misses=0 | blocked=1 | hit_rate=100.0% | entries=208 | avg_latency=13.5ms
+2026-03-17 13:55:17 | INFO    | STATS    | queries=12 | hits=12 | misses=0 | blocked=1 | hit_rate=100.0% | entries=208 | avg_latency=13.5ms
+2026-03-17 13:55:22 | INFO    | STATS    | queries=12 | hits=12 | misses=0 | blocked=1 | hit_rate=100.0% | entries=208 | avg_latency=13.5ms
+2026-03-17 13:55:22 | INFO    | STATS    | queries=12 | hits=12 | misses=0 | blocked=1 | hit_rate=100.0% | entries=208 | avg_latency=13.5ms
+2026-03-17 13:55:27 | INFO    | STATS    | queries=12 | hits=12 | misses=0 | blocked=1 | hit_rate=100.0% | entries=208 | avg_latency=13.5ms
+2026-03-17 13:55:27 | INFO    | STATS    | queries=12 | hits=12 | misses=0 | blocked=1 | hit_rate=100.0% | entries=208 | avg_latency=13.5ms
+2026-03-17 13:55:32 | INFO    | STATS    | queries=12 | hits=12 | misses=0 | blocked=1 | hit_rate=100.0% | entries=208 | avg_latency=13.5ms
+2026-03-17 13:55:32 | INFO    | STATS    | queries=12 | hits=12 | misses=0 | blocked=1 | hit_rate=100.0% | entries=208 | avg_latency=13.5ms
+2026-03-17 13:55:37 | INFO    | STATS    | queries=12 | hits=12 | misses=0 | blocked=1 | hit_rate=100.0% | entries=208 | avg_latency=13.5ms
+2026-03-17 13:55:37 | INFO    | QUERY    | [Clinical] "broken leg"
+2026-03-17 13:55:37 | INFO    | STATS    | queries=12 | hits=12 | misses=0 | blocked=1 | hit_rate=100.0% | entries=208 | avg_latency=13.5ms
+2026-03-17 13:55:40 | DEBUG   | STORE    | query="broken leg"
+2026-03-17 13:55:42 | INFO    | STATS    | queries=12 | hits=12 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.5ms
+2026-03-17 13:55:42 | INFO    | STATS    | queries=12 | hits=12 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.5ms
+2026-03-17 13:55:44 | INFO    | QUERY    | [Clinical] "broken leg"
+2026-03-17 13:55:44 | INFO    | HIT      | sim=1.0000 | latency=17.1ms | query="broken leg" | matched="broken leg"
+2026-03-17 13:55:44 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:55:47 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:55:47 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:55:52 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:55:52 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:55:57 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:55:57 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:56:02 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:56:02 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:56:06 | INFO    | QUERY    | [Clinical] "& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/demo.py"
+2026-03-17 13:56:07 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:56:07 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:56:11 | DEBUG   | STORE    | query="& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/demo.py"
+2026-03-17 13:56:11 | INFO    | MISS     | sim=0.1067 | latency=4578.7ms | query="& C:/Users/91991/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/91991/OneDrive/Desktop/xell/demo.py" | provider=Ollama (llama3.2)
+2026-03-17 13:56:12 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:56:12 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:56:17 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:56:17 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:56:22 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:56:22 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:56:27 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:56:27 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:56:32 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:56:32 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:56:33 | INFO    | QUERY    | [Clinical] "blisters"
+2026-03-17 13:56:37 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:56:37 | DEBUG   | STORE    | query="blisters"
+2026-03-17 13:56:37 | INFO    | MISS     | sim=0.2554 | latency=3448.3ms | query="blisters" | provider=Ollama (llama3.2)
+2026-03-17 13:56:37 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:56:42 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:56:42 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:56:47 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:56:47 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:56:52 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:56:52 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:56:57 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:56:57 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:57:02 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:57:07 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:57:12 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:57:17 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:57:19 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:57:22 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:57:27 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:57:32 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:58:19 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:58:19 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:59:19 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 13:59:19 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 14:00:08 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 14:00:12 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 14:00:17 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 14:00:19 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 14:00:22 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 14:00:27 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 14:00:31 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=0 | avg_latency=0.0ms
+2026-03-17 14:00:32 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=0 | avg_latency=0.0ms
+2026-03-17 14:00:37 | INFO    | QUERY    | [Finance] "stock market"
+2026-03-17 14:00:37 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=0 | avg_latency=0.0ms
+2026-03-17 14:00:42 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=0 | avg_latency=0.0ms
+2026-03-17 14:00:47 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=0 | avg_latency=0.0ms
+2026-03-17 14:00:50 | DEBUG   | STORE    | query="stock market"
+2026-03-17 14:00:52 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:00:57 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:01:02 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:01:07 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:01:12 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:01:17 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:01:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:01:22 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:01:27 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:01:32 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:01:37 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:01:42 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:01:47 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:01:52 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:01:57 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:02:02 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:02:07 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:02:12 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:02:17 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:02:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:02:22 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:02:27 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:03:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:03:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:04:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:04:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:05:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:05:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:06:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:06:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:07:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:07:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:08:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:08:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:09:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:09:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:10:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:10:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:11:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:11:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:12:12 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:12:17 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:12:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:12:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:12:22 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:12:27 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:12:32 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:12:37 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:12:42 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:12:47 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:12:52 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:12:57 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:13:02 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:13:07 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:13:12 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:13:17 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:13:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:13:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:13:22 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:13:27 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:13:32 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:13:37 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:13:42 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:13:47 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:13:52 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:13:57 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:14:02 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:14:07 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:14:12 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:14:12 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:14:17 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:14:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:14:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:14:22 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:14:27 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:14:32 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:14:37 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:14:42 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:14:47 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:14:52 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:14:57 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:15:02 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:15:07 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:15:12 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:15:17 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:15:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:15:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:15:22 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:15:24 | INFO    | QUERY    | [Clinical] "patient with headache and fever"
+2026-03-17 14:15:27 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:15:32 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:15:33 | DEBUG   | STORE    | query="patient with headache and fever"
+2026-03-17 14:15:33 | INFO    | MISS     | sim=0.8359 | latency=9047.6ms | query="patient with headache and fever" | provider=Ollama (llama3.2)
+2026-03-17 14:15:33 | INFO    | QUERY    | [Clinical] "how to make pizza"
+2026-03-17 14:15:37 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:15:42 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:15:44 | DEBUG   | STORE    | query="how to make pizza"
+2026-03-17 14:15:44 | INFO    | MISS     | sim=0.0997 | latency=10482.7ms | query="how to make pizza" | provider=Ollama (llama3.2)
+2026-03-17 14:15:44 | INFO    | QUERY    | [Clinical] "tell me about quantum physics"
+2026-03-17 14:15:47 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:15:52 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:15:57 | DEBUG   | STORE    | query="tell me about quantum physics"
+2026-03-17 14:15:57 | INFO    | MISS     | sim=0.1273 | latency=13156.9ms | query="tell me about quantum physics" | provider=Ollama (llama3.2)
+2026-03-17 14:15:57 | INFO    | QUERY    | [Clinical] "what is the weather today"
+2026-03-17 14:15:57 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:16:01 | DEBUG   | STORE    | query="what is the weather today"
+2026-03-17 14:16:01 | INFO    | MISS     | sim=0.1552 | latency=4287.8ms | query="what is the weather today" | provider=Ollama (llama3.2)
+2026-03-17 14:16:02 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:16:07 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:16:12 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:16:17 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:16:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:16:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:16:22 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:16:27 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:16:32 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:16:37 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:16:42 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:16:47 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:16:52 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:16:57 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:17:02 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:17:07 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:17:12 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:17:17 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:17:18 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=207 | avg_latency=0.0ms
+2026-03-17 14:17:18 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=207 | avg_latency=0.0ms
+2026-03-17 14:17:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:17:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:17:22 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:17:27 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:17:32 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:17:37 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:17:42 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:17:47 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:17:52 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:17:57 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:18:02 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:18:07 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:18:12 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:18:17 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:18:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:18:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:18:22 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:18:27 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:18:32 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:18:37 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:18:42 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:18:47 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:18:52 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:18:57 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:19:02 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:19:07 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:19:12 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:19:17 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:19:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:19:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:19:22 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:19:27 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:19:32 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:19:37 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:19:42 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:19:47 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:19:52 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:19:57 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:20:02 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:20:07 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:20:12 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:20:17 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:20:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:20:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:20:22 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:20:27 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:20:32 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:20:37 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:20:42 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:20:45 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 14:20:47 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 14:20:50 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=0 | avg_latency=0.0ms
+2026-03-17 14:20:52 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=0 | avg_latency=0.0ms
+2026-03-17 14:20:55 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:20:57 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:21:02 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:21:03 | INFO    | QUERY    | [Finance] "stock market"
+2026-03-17 14:21:07 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:21:12 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:21:17 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:21:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:21:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=1 | avg_latency=0.0ms
+2026-03-17 14:21:20 | DEBUG   | STORE    | query="stock market"
+2026-03-17 14:21:22 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=2 | avg_latency=0.0ms
+2026-03-17 14:21:25 | INFO    | QUERY    | [Finance] "stock market"
+2026-03-17 14:21:27 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=2 | avg_latency=0.0ms
+2026-03-17 14:21:32 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=2 | avg_latency=0.0ms
+2026-03-17 14:21:37 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=2 | avg_latency=0.0ms
+2026-03-17 14:21:39 | DEBUG   | STORE    | query="stock market"
+2026-03-17 14:21:42 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:21:47 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:21:52 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:21:57 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:22:02 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:22:07 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:22:12 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:22:17 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:22:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:22:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:22:22 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:22:27 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:22:29 | INFO    | BULK     | [Clinical] 200 entries inserted
+2026-03-17 14:22:29 | INFO    | QUERY    | [Clinical] "patient with headache and fever"
+2026-03-17 14:22:29 | INFO    | HIT      | sim=0.7942 | latency=17.9ms | query="patient with headache and fever" | matched="Patient reports fever. Diagnosed with Migraine. Prescribed Ibuprofen."
+2026-03-17 14:22:29 | INFO    | QUERY    | [Clinical] "diabetic patient experiencing chest pain"
+2026-03-17 14:22:32 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:22:33 | DEBUG   | STORE    | query="diabetic patient experiencing chest pain"
+2026-03-17 14:22:33 | INFO    | MISS     | sim=0.6460 | latency=3514.9ms | query="diabetic patient experiencing chest pain" | provider=Ollama (llama3.2)
+2026-03-17 14:22:33 | INFO    | QUERY    | [Clinical] "how to make pizza"
+2026-03-17 14:22:37 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:22:37 | DEBUG   | STORE    | query="how to make pizza"
+2026-03-17 14:22:37 | INFO    | MISS     | sim=0.0997 | latency=3803.3ms | query="how to make pizza" | provider=Ollama (llama3.2)
+2026-03-17 14:22:37 | INFO    | QUERY    | [Clinical] "tell me about quantum physics"
+2026-03-17 14:22:42 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:22:47 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:22:50 | DEBUG   | STORE    | query="tell me about quantum physics"
+2026-03-17 14:22:50 | INFO    | MISS     | sim=0.1273 | latency=13110.7ms | query="tell me about quantum physics" | provider=Ollama (llama3.2)
+2026-03-17 14:22:50 | INFO    | QUERY    | [Clinical] "what is the weather today"
+2026-03-17 14:22:52 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:22:54 | DEBUG   | STORE    | query="what is the weather today"
+2026-03-17 14:22:54 | INFO    | MISS     | sim=0.1238 | latency=4538.1ms | query="what is the weather today" | provider=Ollama (llama3.2)
+2026-03-17 14:22:54 | INFO    | QUERY    | [Clinical] "elderly patient with back pain"
+2026-03-17 14:22:57 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:22:58 | DEBUG   | STORE    | query="elderly patient with back pain"
+2026-03-17 14:22:58 | INFO    | MISS     | sim=0.5674 | latency=3339.8ms | query="elderly patient with back pain" | provider=Ollama (llama3.2)
+2026-03-17 14:23:02 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:23:07 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:23:12 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:23:17 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:23:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:23:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:23:22 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:23:27 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:23:32 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:23:37 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:23:42 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:23:47 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:23:52 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:23:57 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:24:02 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:24:07 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:24:12 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:24:17 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:24:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:24:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:24:22 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:24:27 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:24:32 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:24:37 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:24:42 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:24:47 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:24:52 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:24:57 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:25:02 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:25:07 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:25:12 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:25:17 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:25:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:25:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:25:22 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:25:27 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:25:32 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:25:37 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:25:42 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:25:47 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:25:52 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:25:57 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:26:02 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:26:07 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:26:12 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:26:15 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:26:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:26:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:26:19 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:26:25 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:26:26 | INFO    | QUERY    | [Finance] "tuberculosis"
+2026-03-17 14:26:30 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:26:35 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:26:40 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=3 | avg_latency=0.0ms
+2026-03-17 14:26:40 | DEBUG   | STORE    | query="tuberculosis"
+2026-03-17 14:26:45 | INFO    | STATS    | queries=0 | hits=0 | misses=0 | blocked=0 | hit_rate=0.0% | entries=4 | avg_latency=0.0ms
+2026-03-17 14:26:45 | INFO    | QUERY    | [Finance] "tuberculosis"
+2026-03-17 14:26:45 | INFO    | HIT      | sim=1.0000 | latency=17.0ms | query="tuberculosis" | matched="tuberculosis"
+2026-03-17 14:26:45 | INFO    | STATS    | queries=1 | hits=1 | misses=0 | blocked=0 | hit_rate=100.0% | entries=4 | avg_latency=17.0ms
+2026-03-17 14:26:49 | INFO    | STATS    | queries=1 | hits=1 | misses=0 | blocked=0 | hit_rate=100.0% | entries=4 | avg_latency=17.0ms
+2026-03-17 14:26:55 | INFO    | STATS    | queries=1 | hits=1 | misses=0 | blocked=0 | hit_rate=100.0% | entries=4 | avg_latency=17.0ms
+2026-03-17 14:26:55 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 14:26:59 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 14:27:05 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 14:27:09 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 14:27:15 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 14:27:19 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 14:27:19 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 14:27:19 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 14:27:25 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 14:27:29 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 14:27:35 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 14:27:39 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 14:27:45 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 14:27:49 | INFO    | QUERY    | [Clinical] "joint pain"
+2026-03-17 14:27:50 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=209 | avg_latency=13.8ms
+2026-03-17 14:27:52 | DEBUG   | STORE    | query="joint pain"
+2026-03-17 14:27:55 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:27:59 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:28:05 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:28:09 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:28:15 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:28:19 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:28:19 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:28:19 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:28:25 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:28:29 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:28:35 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:28:39 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:28:45 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:28:49 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:28:55 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:28:59 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:29:05 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:29:09 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:29:15 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:29:19 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:29:19 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:29:19 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:29:25 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:29:29 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:29:35 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:29:39 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:29:45 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:29:49 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:29:55 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:29:59 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:30:05 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:30:09 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:30:15 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:30:19 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:30:19 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:30:19 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:30:25 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:30:29 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:30:35 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:30:39 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:30:45 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:30:49 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:30:55 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:30:59 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:31:05 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:31:09 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:31:15 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:31:19 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:31:19 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:31:19 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:31:25 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:31:29 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:31:35 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:31:39 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:31:45 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:31:49 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:31:55 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:31:59 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:32:05 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:32:09 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:32:15 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:32:19 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:32:19 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:32:19 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:32:25 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:32:29 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:32:35 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:32:39 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:32:45 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:32:49 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:32:55 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:32:59 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:33:05 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:33:09 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:33:15 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:33:19 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:33:19 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:33:19 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:33:25 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:33:29 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:33:35 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:33:39 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:33:45 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:33:49 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:33:55 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:33:59 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:34:05 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:34:09 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:34:15 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:34:19 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:34:19 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:34:19 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:34:25 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:34:29 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:34:35 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:34:39 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:34:45 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:34:49 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:34:55 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:34:59 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:35:05 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:35:09 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:35:15 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:35:19 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:35:19 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
+2026-03-17 14:35:19 | INFO    | STATS    | queries=13 | hits=13 | misses=0 | blocked=1 | hit_rate=100.0% | entries=210 | avg_latency=13.8ms
